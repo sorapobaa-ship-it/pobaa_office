@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>포바 비서실</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="포바 비서실">
+<meta name="application-name" content="포바 비서실">
+<meta name="theme-color" content="#F6F2E8">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="김소라 님의 포바 비서실 — 오늘의 경제 이슈, 쿠팡파트너스 문구, 연말 마감 일정을 한 화면에.">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADkklEQVR42u3dQUrkQBSA4fjIRtx4McX7CLMY8D6DXsqlCOp2Fj04obXbNqaSqlffvxsYNFX98ZKyxT57fX4cSnZ+cTmoTG8vT0W//ghEu033uQSUkYlkUBZUMmKRUskiREYsEFkeBxbpiYxYIHKoIKPDo00RHGR05WPEwi3mR5ODjD5HSJDBx0wcZPTsI8jgY7GjrPopjA3D43s4yODjcxxk8LFr3Pyyru7vvDaf9nB9u+0FnO39muA6YwOIOqHs/eR0bRxY1EzkGI5yMphoRcnUxxo/5yCj0S39PzlKjA0sWhwh78MjWtdthJT74lFobJDRro93DNEcZ6224UEGH8dwLHhPISOHjx2JqByvNnwJggw+yuIgI6WP8Aa9Dj12RD1OVdvwCDL4KP5AqnzBoTI43FNy31lMDhXAYWykHx4mh+AQHNoehweOHh47TA7BITgEh+AQHIJDcChLY/2X+HDzO+vuX/35ZXKQ0eTqwt5ZY3s4epBR+UrDflmv04rgEByCQ3AIDsEhOATHJlX+jlQn6w37ZaVN3lZ68FHzGsPeWd2hxuZ28FvvUa2w+7VdT7+nle++e1n63c7arsdRVnAIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkMN1cBHavzwkwZq+6CC6fVU/gkbkVuG1aXFkVtG/WsMu2aljeHoR0bN63VaERyCQ3AIDsEhOASH4ChaW5/5nnW9Yb+stMnbSg8+al5j2DurO9RoB+W0IjgEh+rF8XB9a+9aafaLZXIIDsGhKnB47Mj9wGFyqBgOwyPx2DA5BIc2weHOkvWesszk4COljGEY4u3lyVbqY28vT1GPU1U1NpZ8IOUjmYyFTyt8ZJLxD8eCjx185JCxIxGV49WG2x6tXKjW3/CYjhE+yJhiiOY4a7VNPnt9fnz/x/nFZYnvcXV/51VshcX0HhKt6yZjpclRbniYIk2Y2Hv0XBsHIjWPii9wrOYDlNpuxx9PrNvjUCV9xBGn/Cd1KOPgaYUPMo4dZfnoXMbgF4x1pJhnSunHxteTg49uZZx0W+GjTxmnPnPw0aGM4fS/Jrj7cn4+1gmLOacVI6QfGXOOsnx0ImOY90dq3WLSs5iPA5H0LH6KA5HELJbBgUhKFkvi2LssSpo2UQTHpxcKSlsgpv0FXg15yJ81HbQAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADkklEQVR42u3dQUrkQBSA4fjIRtx4McX7CLMY8D6DXsqlCOp2Fj04obXbNqaSqlffvxsYNFX98ZKyxT57fX4cSnZ+cTmoTG8vT0W//ghEu033uQSUkYlkUBZUMmKRUskiREYsEFkeBxbpiYxYIHKoIKPDo00RHGR05WPEwi3mR5ODjD5HSJDBx0wcZPTsI8jgY7GjrPopjA3D43s4yODjcxxk8LFr3Pyyru7vvDaf9nB9u+0FnO39muA6YwOIOqHs/eR0bRxY1EzkGI5yMphoRcnUxxo/5yCj0S39PzlKjA0sWhwh78MjWtdthJT74lFobJDRro93DNEcZ6224UEGH8dwLHhPISOHjx2JqByvNnwJggw+yuIgI6WP8Aa9Dj12RD1OVdvwCDL4KP5AqnzBoTI43FNy31lMDhXAYWykHx4mh+AQHNoehweOHh47TA7BITgEh+AQHIJDcChLY/2X+HDzO+vuX/35ZXKQ0eTqwt5ZY3s4epBR+UrDflmv04rgEByCQ3AIDsEhOATHJlX+jlQn6w37ZaVN3lZ68FHzGsPeWd2hxuZ28FvvUa2w+7VdT7+nle++e1n63c7arsdRVnAIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkMN1cBHavzwkwZq+6CC6fVU/gkbkVuG1aXFkVtG/WsMu2aljeHoR0bN63VaERyCQ3AIDsEhOASH4ChaW5/5nnW9Yb+stMnbSg8+al5j2DurO9RoB+W0IjgEh+rF8XB9a+9aafaLZXIIDsGhKnB47Mj9wGFyqBgOwyPx2DA5BIc2weHOkvWesszk4COljGEY4u3lyVbqY28vT1GPU1U1NpZ8IOUjmYyFTyt8ZJLxD8eCjx185JCxIxGV49WG2x6tXKjW3/CYjhE+yJhiiOY4a7VNPnt9fnz/x/nFZYnvcXV/51VshcX0HhKt6yZjpclRbniYIk2Y2Hv0XBsHIjWPii9wrOYDlNpuxx9PrNvjUCV9xBGn/Cd1KOPgaYUPMo4dZfnoXMbgF4x1pJhnSunHxteTg49uZZx0W+GjTxmnPnPw0aGM4fS/Jrj7cn4+1gmLOacVI6QfGXOOsnx0ImOY90dq3WLSs5iPA5H0LH6KA5HELJbBgUhKFkvi2LssSpo2UQTHpxcKSlsgpv0FXg15yJ81HbQAAAAASUVORK5CYII=">
+<style>
+:root{
+  --bg:#F6F2E8; --bg2:#EFE9DB; --card:#FFFDF8; --ink:#2E2A24; --ink2:#6B6154; --ink3:#948A7B;
+  --line:#E8DFCE; --line2:#F0E9DA;
+  --green:#4CAF7D; --green-ink:#2C7A54; --green-soft:#E9F5EE; --green-line:#CBE7D8;
+  --warm:#C4714E; --warm-soft:#FBEDE5; --warm-line:#F0D6C6;
+  --blue:#4B7CA3; --blue-soft:#EBF2F7; --blue-line:#CFE0EC;
+  --gold:#A8812E; --gold-soft:#FBF3DE;
+  --shadow:0 1px 2px rgba(94,72,44,.05), 0 10px 26px -12px rgba(94,72,44,.18);
+  --r:20px; --r-sm:13px;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  font-size:16px; line-height:1.62; letter-spacing:-0.01em;
+  background-image:radial-gradient(1200px 520px at 50% -140px,#FFFBF2 0%,rgba(255,251,242,0) 70%);
+  padding-bottom:calc(34px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+.wrap{max-width:1000px; margin:0 auto; padding:0 15px}
+
+/* ---------- 상단 ---------- */
+.top{
+  position:sticky; top:0; z-index:30;
+  padding:calc(10px + env(safe-area-inset-top)) 15px 10px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  background:rgba(246,242,232,.86);
+  backdrop-filter:saturate(150%) blur(14px); -webkit-backdrop-filter:saturate(150%) blur(14px);
+  border-bottom:1px solid rgba(232,223,206,.7);
+}
+.brand{display:flex; align-items:center; gap:8px; font-weight:700; font-size:16px; letter-spacing:-0.02em}
+.brand svg{display:block}
+.clock{font-size:12.5px; color:var(--ink2); font-variant-numeric:tabular-nums; background:#FFFDF8cc; border:1px solid var(--line); padding:5px 10px; border-radius:999px; white-space:nowrap}
+
+/* ---------- 카드 ---------- */
+.card{
+  background:var(--card); border:1px solid rgba(94,72,44,.07); border-radius:var(--r);
+  box-shadow:var(--shadow); margin-top:16px; padding:20px 20px 22px;
+  scroll-margin-top:calc(84px + env(safe-area-inset-top));
+}
+.flash{animation:flash 1.8s ease}
+@keyframes flash{
+  0%{box-shadow:0 0 0 0 rgba(76,175,125,.45), var(--shadow)}
+  22%{box-shadow:0 0 0 6px rgba(76,175,125,.22), var(--shadow); background:#FEFFFC}
+  70%{box-shadow:0 0 0 3px rgba(76,175,125,.10), var(--shadow)}
+  100%{box-shadow:0 0 0 0 rgba(76,175,125,0), var(--shadow)}
+}
+h1,h2,h3{margin:0; letter-spacing:-0.025em; line-height:1.4}
+h1{font-size:21px}
+h2{font-size:18px; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+h2 .dot{width:8px; height:8px; border-radius:3px; background:var(--green); flex:none}
+h3{font-size:15.5px; font-weight:700}
+.sub{color:var(--ink2); font-size:13.5px; margin:6px 0 0}
+.sec-head{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; margin-bottom:14px; flex-wrap:wrap}
+.pill-note{font-size:11.5px; color:var(--ink2); background:var(--bg2); border:1px solid var(--line); padding:4px 9px; border-radius:999px; white-space:nowrap; font-variant-numeric:tabular-nums}
+
+/* ---------- 히어로 ---------- */
+.hero{padding:18px 18px 14px; overflow:hidden}
+.hero .lead{display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:2px}
+.scene{
+  margin:8px auto 0; max-width:700px; border-radius:16px;
+  background:radial-gradient(120% 90% at 50% 12%, #FFFCF4 0%, #F7F1E3 55%, #F1E9D8 100%);
+  overflow:hidden;
+}
+.scene svg{display:block; width:100%; height:auto}
+.hotspot{cursor:pointer; transition:filter .18s ease}
+.hotspot:hover,.hotspot:focus-visible{filter:brightness(1.05) drop-shadow(0 3px 7px rgba(120,90,50,.22))}
+.hotspot:focus{outline:none}
+.hotspot:active{filter:brightness(.97)}
+.hint{
+  display:flex; align-items:center; gap:8px; margin-top:10px;
+  font-size:12.5px; color:var(--ink2); line-height:1.5; min-height:20px;
+}
+.hint b{color:var(--green-ink); font-weight:700}
+.chips{display:flex; gap:7px; flex-wrap:wrap; margin-top:10px}
+.chip{
+  font:inherit; font-size:12.5px; color:var(--ink2); background:#FFFDF8;
+  border:1px solid var(--line); border-radius:999px; padding:6px 11px; cursor:pointer;
+  display:inline-flex; align-items:center; gap:5px;
+}
+.chip:hover{background:#FFF8EA; color:var(--ink)}
+.chip .e{font-size:13px}
+
+/* ---------- 경제 카드 ---------- */
+.econ{display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:13px; margin-top:4px}
+.econ-card{
+  border:1px solid var(--line); border-radius:15px; padding:14px 14px 13px; background:#FFFEFB;
+  display:flex; flex-direction:column; gap:8px;
+}
+.econ-head{display:flex; align-items:center; justify-content:space-between; gap:8px}
+.tag{font-size:11px; font-weight:700; letter-spacing:.01em; padding:3px 8px; border-radius:7px; border:1px solid}
+.t-warm{color:var(--warm); background:var(--warm-soft); border-color:var(--warm-line)}
+.t-green{color:var(--green-ink); background:var(--green-soft); border-color:var(--green-line)}
+.t-blue{color:var(--blue); background:var(--blue-soft); border-color:var(--blue-line)}
+.t-gold{color:var(--gold); background:var(--gold-soft); border-color:#EFE0B9}
+.when{font-size:11px; color:var(--ink3); font-variant-numeric:tabular-nums}
+.econ-card h3{font-size:14.5px; line-height:1.45}
+.fig{display:flex; align-items:baseline; gap:7px; flex-wrap:wrap; margin-top:-2px}
+.fig b{font-size:23px; letter-spacing:-0.03em; font-variant-numeric:tabular-nums}
+.delta{font-size:12px; font-weight:700; padding:2px 7px; border-radius:6px; font-variant-numeric:tabular-nums}
+.up{color:#B4442F; background:#FBEAE5}
+.down{color:#2A6FA8; background:#E8F1F9}
+.flat{color:var(--ink2); background:var(--bg2)}
+.econ-card ul{margin:0; padding-left:15px; font-size:12.9px; color:var(--ink2); line-height:1.58}
+.econ-card li{margin:3px 0}
+.econ-card li b{color:var(--ink); font-weight:650}
+.src{
+  margin-top:auto; padding-top:9px; border-top:1px dashed var(--line);
+  font-size:11px; color:var(--ink3); display:flex; gap:6px; flex-wrap:wrap; align-items:center;
+}
+.src a{color:var(--blue); text-decoration:none; border-bottom:1px solid #CFE0EC}
+.src a:hover{color:#356088}
+.foot{font-size:11.5px; color:var(--ink3); margin:14px 0 0; line-height:1.6}
+
+/* ---------- 복사 박스 ---------- */
+.copybox{
+  border:1px solid var(--green-line); background:var(--green-soft); border-radius:14px; padding:14px;
+  display:flex; flex-direction:column; gap:10px;
+}
+.copybox .label{font-size:11.5px; font-weight:700; color:var(--green-ink); letter-spacing:.01em}
+.phrase{
+  font-size:14px; line-height:1.6; color:#20402F; background:#FFFEFB; border:1px dashed var(--green-line);
+  padding:11px 12px; border-radius:10px; user-select:all; -webkit-user-select:all;
+}
+.row{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+.btn{
+  font:inherit; font-size:13.5px; font-weight:700; cursor:pointer;
+  border-radius:10px; padding:9px 14px; border:1px solid transparent;
+  display:inline-flex; align-items:center; gap:6px; transition:transform .06s ease, background .15s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--green); color:#fff; box-shadow:0 2px 6px rgba(44,122,84,.25)}
+.btn-primary:hover{background:#43A173}
+.btn-primary.done{background:#2C7A54}
+.btn-ghost{background:#FFFDF8; color:var(--ink2); border-color:var(--line)}
+.btn-ghost:hover{background:#FFF6E8; color:var(--ink)}
+.tiny{font-size:11.5px; color:var(--ink3)}
+
+/* ---------- 체크리스트 ---------- */
+.checklist{list-style:none; margin:12px 0 0; padding:0; display:flex; flex-direction:column; gap:8px}
+.checklist li{display:flex; gap:10px; align-items:flex-start}
+.checklist input{appearance:none; -webkit-appearance:none; margin:2px 0 0; width:19px; height:19px; flex:none;
+  border:1.6px solid #D6C9B2; border-radius:6px; background:#FFFDF8; cursor:pointer; position:relative; transition:.15s}
+.checklist input:checked{background:var(--green); border-color:var(--green)}
+.checklist input:checked::after{content:""; position:absolute; left:5.5px; top:2.5px; width:5px; height:9px;
+  border:2.2px solid #fff; border-top:0; border-left:0; transform:rotate(42deg)}
+.checklist label{flex:1; font-size:13.4px; color:var(--ink2); line-height:1.55; cursor:pointer}
+.checklist input:checked + label{color:var(--ink3); text-decoration:line-through; text-decoration-color:#C9BCA6}
+.checklist label b{color:var(--ink); font-weight:650}
+.checklist input:checked + label b{color:var(--ink3)}
+.count{font-size:11.5px; color:var(--green-ink); background:var(--green-soft); border:1px solid var(--green-line); padding:3px 9px; border-radius:999px; font-variant-numeric:tabular-nums}
+
+/* ---------- 탭 ---------- */
+.tabs{display:flex; gap:6px; margin:2px 0 12px; border-bottom:1px solid var(--line); padding-bottom:0; overflow-x:auto; -webkit-overflow-scrolling:touch}
+.tab{
+  font:inherit; font-size:13.5px; font-weight:600; color:var(--ink2); background:none; border:0; cursor:pointer;
+  padding:9px 12px 11px; border-bottom:2.5px solid transparent; white-space:nowrap; margin-bottom:-1px;
+}
+.tab[aria-selected="true"]{color:var(--green-ink); border-bottom-color:var(--green)}
+.panel[hidden]{display:none}
+textarea{
+  width:100%; min-height:196px; font:inherit; font-size:16px; line-height:1.7; color:var(--ink);
+  background:#FFFEFB; border:1px solid var(--line); border-radius:12px; padding:12px 13px; resize:vertical;
+  -webkit-appearance:none;
+}
+textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3px rgba(76,175,125,.13)}
+.saved{font-size:11px; color:var(--ink3); margin-left:auto; font-variant-numeric:tabular-nums}
+
+/* ---------- 일정 ---------- */
+.timeline{display:flex; flex-direction:column; gap:10px; margin-top:4px}
+.sched{
+  display:flex; gap:13px; padding:13px; border:1px solid var(--line); border-radius:14px; background:#FFFEFB;
+  align-items:flex-start;
+}
+.sched.today{border-color:#E7C6B2; background:#FFFBF6}
+.date-badge{
+  flex:none; width:52px; text-align:center; border-radius:11px; background:var(--bg2); border:1px solid var(--line);
+  padding:6px 4px 7px; line-height:1.15;
+}
+.date-badge .m{font-size:10px; color:var(--ink3); font-weight:700}
+.date-badge .d{font-size:17px; font-weight:800; letter-spacing:-.04em; font-variant-numeric:tabular-nums}
+.sched.today .date-badge{background:#FBEDE5; border-color:#EECDBB}
+.sched.today .date-badge .d{color:#B4442F}
+.sched-body{min-width:0; flex:1}
+.sched-title{font-size:14.2px; font-weight:700; display:flex; gap:7px; align-items:center; flex-wrap:wrap}
+.dday{font-size:10.5px; font-weight:800; padding:2.5px 7px; border-radius:6px; letter-spacing:.02em; font-variant-numeric:tabular-nums}
+.dday.now{color:#B4442F; background:#FBE3DA}
+.dday.soon{color:var(--warm); background:var(--warm-soft)}
+.dday.later{color:var(--blue); background:var(--blue-soft)}
+.dday.past{color:var(--ink3); background:var(--bg2)}
+.sched-meta{font-size:12.4px; color:var(--ink2); margin-top:4px; line-height:1.55}
+.sched-meta a{color:var(--blue); text-decoration:none; border-bottom:1px solid #CFE0EC}
+.sched-note{font-size:12px; color:var(--ink3); margin-top:5px; line-height:1.55}
+
+/* ---------- 투두 ---------- */
+.todo-wrap{margin-top:20px; padding-top:16px; border-top:1px solid var(--line2)}
+.todo-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px}
+.bar{height:6px; background:var(--bg2); border-radius:999px; overflow:hidden; margin:0 0 12px}
+.bar i{display:block; height:100%; width:0%; background:linear-gradient(90deg,#6CC79B,#4CAF7D); border-radius:999px; transition:width .35s ease}
+.todos{list-style:none; margin:0 0 12px; padding:0; display:flex; flex-direction:column; gap:7px}
+.todo{display:flex; align-items:flex-start; gap:10px; padding:9px 10px; border-radius:11px; background:#FFFEFB; border:1px solid var(--line2)}
+.todo input{appearance:none; -webkit-appearance:none; margin:3px 0 0; width:19px; height:19px; flex:none;
+  border:1.6px solid #D6C9B2; border-radius:6px; background:#fff; cursor:pointer; position:relative}
+.todo input:checked{background:var(--green); border-color:var(--green)}
+.todo input:checked::after{content:""; position:absolute; left:5.5px; top:2.5px; width:5px; height:9px;
+  border:2.2px solid #fff; border-top:0; border-left:0; transform:rotate(42deg)}
+.todo-label{flex:1; font-size:13.6px; line-height:1.5; min-width:0; word-break:break-word; cursor:pointer}
+.todo.done .todo-label{color:var(--ink3); text-decoration:line-through; text-decoration-color:#C9BCA6}
+.todo .due{font-size:10.5px; font-weight:700; color:var(--ink3); background:var(--bg2); padding:1.5px 6px; border-radius:5px; margin-left:6px; white-space:nowrap; vertical-align:1px}
+.todo .due.now{color:#B4442F; background:#FBE3DA}
+.del{font:inherit; border:0; background:none; color:#C3B7A3; cursor:pointer; font-size:16px; line-height:1; padding:2px 4px; border-radius:6px}
+.del:hover{color:#B4442F; background:#FBEAE5}
+.add{display:flex; gap:8px}
+.add input{
+  flex:1; font:inherit; font-size:16px; padding:11px 13px; border:1px solid var(--line); border-radius:11px;
+  background:#FFFEFB; color:var(--ink); min-width:0; -webkit-appearance:none;
+}
+.add input:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3px rgba(76,175,125,.13)}
+.empty{font-size:12.5px; color:var(--ink3); text-align:center; padding:12px 0}
+
+/* ---------- 푸터 ---------- */
+.foot-note{text-align:center; font-size:11.5px; color:var(--ink3); line-height:1.8; margin:22px 0 0}
+.foot-note b{color:var(--ink2)}
+
+/* ---------- 토스트 ---------- */
+#toast{
+  position:fixed; left:50%; bottom:calc(22px + env(safe-area-inset-bottom)); transform:translate(-50%,14px);
+  background:#2E2A24; color:#FFF9EC; font-size:13px; font-weight:600; padding:11px 17px; border-radius:999px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22); opacity:0; pointer-events:none; transition:opacity .22s, transform .22s;
+  z-index:80; max-width:86vw; text-align:center;
+}
+#toast.show{opacity:1; transform:translate(-50%,0)}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 12px}
+  .card{padding:16px 15px 18px; border-radius:18px; margin-top:13px}
+  h1{font-size:19px}
+  h2{font-size:16.5px}
+  .hero{padding:14px 12px 12px}
+  .scene{margin:4px -8px 0; max-width:none}
+  .econ{grid-template-columns:1fr}
+  .econ-card h3{font-size:14.2px}
+  .fig b{font-size:21px}
+  .sched{padding:11px; gap:10px}
+  .date-badge{width:46px}
+  .date-badge .d{font-size:16px}
+  .clock{font-size:11.5px; padding:4px 8px}
+  .scene .hint{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  .flash{animation:none}
+  * {scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3.6" width="18" height="4.4" rx="2.2" fill="#4CAF7D"/>
+      <rect x="4.6" y="6.4" width="4.2" height="10.6" rx="2.1" fill="#4CAF7D"/>
+      <rect x="15.2" y="6.4" width="4.2" height="10.6" rx="2.1" fill="#4CAF7D"/>
+      <rect x="3" y="15.2" width="18" height="4.4" rx="2.2" fill="#4CAF7D"/>
+    </svg>
+    포바 비서실
+  </div>
+  <div class="clock" id="clock">—</div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ 1. 비서실 그림 ============ -->
+  <section class="card hero" id="office">
+    <div class="lead">
+      <h1>오늘의 비서실</h1>
+      <span class="sub" style="margin:0">2026.11.30 (월)</span>
+    </div>
+    <p class="sub">그림 속 물건을 눌러 보세요. 모니터는 경제 이슈, 책상 위 노트는 블로그·파트너스, 벽걸이 달력은 마감 일정으로 데려갑니다.</p>
+
+    <div class="scene" id="scene">
+      <svg viewBox="0 0 800 640" role="img" aria-label="아이소메트릭 비서실: 책상과 듀얼 모니터, 초록 ㅍ 마스코트 포바, 책장, 커피잔, 벽걸이 달력, 창문이 있는 방" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="400,262 135,415 135,235 400,82" fill="#EFE4CE"/>
+      <polygon points="400,262 665,415 665,235 400,82" fill="#F6EDDD"/>
+      <polygon points="400,82 135,235 135,238.6 400,85.6" fill="#C9B392" opacity="0.85"/>
+      <polygon points="400,82 665,235 665,238.6 400,85.6" fill="#C9B392" opacity="0.7"/>
+      <polygon points="400,262 135,415 135,406.6 400,253.6" fill="#C9B392" opacity="0.5"/>
+      <polygon points="400,262 665,415 665,406.6 400,253.6" fill="#C9B392" opacity="0.42"/>
+      <polygon points="400,262 429.4,279 400,296 370.6,279" fill="#E9D8BC"/>
+      <polygon points="370.6,279 400,296 370.6,313 341.1,296" fill="#E2CFAF"/>
+      <polygon points="341.1,296 370.6,313 341.1,330 311.7,313" fill="#E9D8BC"/>
+      <polygon points="311.7,313 341.1,330 311.7,347 282.2,330" fill="#E2CFAF"/>
+      <polygon points="282.2,330 311.7,347 282.2,364 252.8,347" fill="#E9D8BC"/>
+      <polygon points="252.8,347 282.2,364 252.8,381 223.4,364" fill="#E2CFAF"/>
+      <polygon points="223.4,364 252.8,381 223.4,398 193.9,381" fill="#E9D8BC"/>
+      <polygon points="193.9,381 223.4,398 193.9,415 164.5,398" fill="#E2CFAF"/>
+      <polygon points="164.5,398 193.9,415 164.5,432 135,415" fill="#E9D8BC"/>
+      <polygon points="429.4,279 458.9,296 429.4,313 400,296" fill="#E2CFAF"/>
+      <polygon points="400,296 429.4,313 400,330 370.6,313" fill="#E9D8BC"/>
+      <polygon points="370.6,313 400,330 370.6,347 341.1,330" fill="#E2CFAF"/>
+      <polygon points="341.1,330 370.6,347 341.1,364 311.7,347" fill="#E9D8BC"/>
+      <polygon points="311.7,347 341.1,364 311.7,381 282.2,364" fill="#E2CFAF"/>
+      <polygon points="282.2,364 311.7,381 282.2,398 252.8,381" fill="#E9D8BC"/>
+      <polygon points="252.8,381 282.2,398 252.8,415 223.4,398" fill="#E2CFAF"/>
+      <polygon points="223.4,398 252.8,415 223.4,432 193.9,415" fill="#E9D8BC"/>
+      <polygon points="193.9,415 223.4,432 193.9,449 164.5,432" fill="#E2CFAF"/>
+      <polygon points="458.9,296 488.3,313 458.9,330 429.4,313" fill="#E9D8BC"/>
+      <polygon points="429.4,313 458.9,330 429.4,347 400,330" fill="#E2CFAF"/>
+      <polygon points="400,330 429.4,347 400,364 370.6,347" fill="#E9D8BC"/>
+      <polygon points="370.6,347 400,364 370.6,381 341.1,364" fill="#E2CFAF"/>
+      <polygon points="341.1,364 370.6,381 341.1,398 311.7,381" fill="#E9D8BC"/>
+      <polygon points="311.7,381 341.1,398 311.7,415 282.2,398" fill="#E2CFAF"/>
+      <polygon points="282.2,398 311.7,415 282.2,432 252.8,415" fill="#E9D8BC"/>
+      <polygon points="252.8,415 282.2,432 252.8,449 223.4,432" fill="#E2CFAF"/>
+      <polygon points="223.4,432 252.8,449 223.4,466 193.9,449" fill="#E9D8BC"/>
+      <polygon points="488.3,313 517.8,330 488.3,347 458.9,330" fill="#E2CFAF"/>
+      <polygon points="458.9,330 488.3,347 458.9,364 429.4,347" fill="#E9D8BC"/>
+      <polygon points="429.4,347 458.9,364 429.4,381 400,364" fill="#E2CFAF"/>
+      <polygon points="400,364 429.4,381 400,398 370.6,381" fill="#E9D8BC"/>
+      <polygon points="370.6,381 400,398 370.6,415 341.1,398" fill="#E2CFAF"/>
+      <polygon points="341.1,398 370.6,415 341.1,432 311.7,415" fill="#E9D8BC"/>
+      <polygon points="311.7,415 341.1,432 311.7,449 282.2,432" fill="#E2CFAF"/>
+      <polygon points="282.2,432 311.7,449 282.2,466 252.8,449" fill="#E9D8BC"/>
+      <polygon points="252.8,449 282.2,466 252.8,483 223.4,466" fill="#E2CFAF"/>
+      <polygon points="517.8,330 547.2,347 517.8,364 488.3,347" fill="#E9D8BC"/>
+      <polygon points="488.3,347 517.8,364 488.3,381 458.9,364" fill="#E2CFAF"/>
+      <polygon points="458.9,364 488.3,381 458.9,398 429.4,381" fill="#E9D8BC"/>
+      <polygon points="429.4,381 458.9,398 429.4,415 400,398" fill="#E2CFAF"/>
+      <polygon points="400,398 429.4,415 400,432 370.6,415" fill="#E9D8BC"/>
+      <polygon points="370.6,415 400,432 370.6,449 341.1,432" fill="#E2CFAF"/>
+      <polygon points="341.1,432 370.6,449 341.1,466 311.7,449" fill="#E9D8BC"/>
+      <polygon points="311.7,449 341.1,466 311.7,483 282.2,466" fill="#E2CFAF"/>
+      <polygon points="282.2,466 311.7,483 282.2,500 252.8,483" fill="#E9D8BC"/>
+      <polygon points="547.2,347 576.6,364 547.2,381 517.8,364" fill="#E2CFAF"/>
+      <polygon points="517.8,364 547.2,381 517.8,398 488.3,381" fill="#E9D8BC"/>
+      <polygon points="488.3,381 517.8,398 488.3,415 458.9,398" fill="#E2CFAF"/>
+      <polygon points="458.9,398 488.3,415 458.9,432 429.4,415" fill="#E9D8BC"/>
+      <polygon points="429.4,415 458.9,432 429.4,449 400,432" fill="#E2CFAF"/>
+      <polygon points="400,432 429.4,449 400,466 370.6,449" fill="#E9D8BC"/>
+      <polygon points="370.6,449 400,466 370.6,483 341.1,466" fill="#E2CFAF"/>
+      <polygon points="341.1,466 370.6,483 341.1,500 311.7,483" fill="#E9D8BC"/>
+      <polygon points="311.7,483 341.1,500 311.7,517 282.2,500" fill="#E2CFAF"/>
+      <polygon points="576.6,364 606.1,381 576.6,398 547.2,381" fill="#E9D8BC"/>
+      <polygon points="547.2,381 576.6,398 547.2,415 517.8,398" fill="#E2CFAF"/>
+      <polygon points="517.8,398 547.2,415 517.8,432 488.3,415" fill="#E9D8BC"/>
+      <polygon points="488.3,415 517.8,432 488.3,449 458.9,432" fill="#E2CFAF"/>
+      <polygon points="458.9,432 488.3,449 458.9,466 429.4,449" fill="#E9D8BC"/>
+      <polygon points="429.4,449 458.9,466 429.4,483 400,466" fill="#E2CFAF"/>
+      <polygon points="400,466 429.4,483 400,500 370.6,483" fill="#E9D8BC"/>
+      <polygon points="370.6,483 400,500 370.6,517 341.1,500" fill="#E2CFAF"/>
+      <polygon points="341.1,500 370.6,517 341.1,534 311.7,517" fill="#E9D8BC"/>
+      <polygon points="606.1,381 635.5,398 606.1,415 576.6,398" fill="#E2CFAF"/>
+      <polygon points="576.6,398 606.1,415 576.6,432 547.2,415" fill="#E9D8BC"/>
+      <polygon points="547.2,415 576.6,432 547.2,449 517.8,432" fill="#E2CFAF"/>
+      <polygon points="517.8,432 547.2,449 517.8,466 488.3,449" fill="#E9D8BC"/>
+      <polygon points="488.3,449 517.8,466 488.3,483 458.9,466" fill="#E2CFAF"/>
+      <polygon points="458.9,466 488.3,483 458.9,500 429.4,483" fill="#E9D8BC"/>
+      <polygon points="429.4,483 458.9,500 429.4,517 400,500" fill="#E2CFAF"/>
+      <polygon points="400,500 429.4,517 400,534 370.6,517" fill="#E9D8BC"/>
+      <polygon points="370.6,517 400,534 370.6,551 341.1,534" fill="#E2CFAF"/>
+      <polygon points="635.5,398 665,415 635.5,432 606.1,415" fill="#E9D8BC"/>
+      <polygon points="606.1,415 635.5,432 606.1,449 576.6,432" fill="#E2CFAF"/>
+      <polygon points="576.6,432 606.1,449 576.6,466 547.2,449" fill="#E9D8BC"/>
+      <polygon points="547.2,449 576.6,466 547.2,483 517.8,466" fill="#E2CFAF"/>
+      <polygon points="517.8,466 547.2,483 517.8,500 488.3,483" fill="#E9D8BC"/>
+      <polygon points="488.3,483 517.8,500 488.3,517 458.9,500" fill="#E2CFAF"/>
+      <polygon points="458.9,500 488.3,517 458.9,534 429.4,517" fill="#E9D8BC"/>
+      <polygon points="429.4,517 458.9,534 429.4,551 400,534" fill="#E2CFAF"/>
+      <polygon points="400,534 429.4,551 400,568 370.6,551" fill="#E9D8BC"/>
+      <polygon points="135,415 400,568 665,415" fill="none" stroke="#D5BF9C" stroke-width="1.6" stroke-linejoin="round" opacity="0.9"/>
+      <polygon points="400,262 135,415 400,568" fill="none" stroke="#D5BF9C" stroke-width="1.2" stroke-linejoin="round" opacity="0.55"/>
+      <g class="hotspot" role="button" tabindex="0" data-target="economy" data-hint="창밖 · 글로벌 경제" aria-label="창문">
+      <title>창문</title>
+      <polygon points="434.7,136 524.2,187.6 524.2,263.8 434.7,212.2" fill="#FFFFFF" opacity="0.9"/>
+      <polygon points="438.3,141.6 520.7,189.2 520.7,258.2 438.3,210.6" fill="#E9F5FC" stroke="#BBD0DA" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="438.3,141.6 520.7,189.2 520.7,231.2 438.3,183.6" fill="#CFE7F6" opacity="0.9"/>
+      <polygon points="442.7,186.1 454.5,192.9 454.5,209.4 442.7,202.6" fill="#BFD3DE"/>
+      <polygon points="457.4,182.6 469.2,189.4 469.2,217.9 457.4,211.1" fill="#A9C2D0"/>
+      <polygon points="472.1,198.6 482.4,204.6 482.4,225.6 472.1,219.6" fill="#BFD3DE"/>
+      <polygon points="485.4,192.8 498.6,200.4 498.6,234.9 485.4,227.3" fill="#A9C2D0"/>
+      <polygon points="501.6,212.6 513.3,219.4 513.3,243.4 501.6,236.6" fill="#BFD3DE"/>
+      <ellipse cx="504.5" cy="191.9" rx="9" ry="7" fill="#FBE6A8"/>
+      <polygon points="438.3,160.2 520.7,207.8 520.7,211.7 438.3,164.1" fill="#FFFFFF"/>
+      <polyline points="479.5,165.4 479.5,234.4" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="433.9,208.1 525.1,260.8 516.9,265.5 425.6,212.8" fill="#FFFFFF"/>
+      <polygon points="525.1,265.6 516.9,270.3 516.9,265.5 525.1,260.8" fill="#E4D8C4"/>
+      <polygon points="425.6,217.6 516.9,270.3 516.9,265.5 425.6,212.8" fill="#F2EADA"/>
+      <polygon points="439.2,215.8 450.9,222.6 439.2,229.4 427.4,222.6" fill="#E39B78"/>
+      <polygon points="450.9,232.2 439.2,239 439.2,229.4 450.9,222.6" fill="#B4704F"/>
+      <polygon points="427.4,232.2 439.2,239 439.2,229.4 427.4,222.6" fill="#D08A66"/>
+      <ellipse cx="438.3" cy="213.3" rx="9" ry="8" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="436.3" cy="211.3" rx="5" ry="4.5" fill="#8CC79B" opacity="0.9"/>
+      <ellipse cx="447.1" cy="221.8" rx="9" ry="8" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="445.1" cy="219.8" rx="5" ry="4.5" fill="#8CC79B" opacity="0.9"/>
+      <ellipse cx="432.4" cy="221.8" rx="9" ry="8" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="430.4" cy="219.8" rx="5" ry="4.5" fill="#8CC79B" opacity="0.9"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="schedule" data-hint="달력 · 연말 마감 일정" aria-label="벽걸이 달력">
+      <title>벽걸이 달력</title>
+      <polygon points="273.4,199.5 217.5,231.8 217.5,291.8 273.4,259.5" fill="#000000" opacity="0.08"/>
+      <polygon points="271.9,197.9 216,230.2 216,290.2 271.9,257.9" fill="#FFFDF6" stroke="#D9CDB4" stroke-width="0.9" stroke-linejoin="round"/>
+      <polygon points="271.9,197.9 216,230.2 216,242.9 271.9,210.6" fill="#E2705F" opacity="0.95"/>
+      <ellipse cx="266.6" cy="199.8" rx="4.2" ry="2.4" fill="none" stroke="#B9A98E" stroke-width="1.6"/>
+      <ellipse cx="253.7" cy="207.3" rx="4.2" ry="2.4" fill="none" stroke="#B9A98E" stroke-width="1.6"/>
+      <ellipse cx="240.7" cy="214.8" rx="4.2" ry="2.4" fill="none" stroke="#B9A98E" stroke-width="1.6"/>
+      <polygon points="265.5,225.1 257.2,229.9 257.2,235.9 265.5,231.1" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="253.7,231.9 245.4,236.7 245.4,242.7 253.7,237.9" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="241.9,238.7 233.7,243.5 233.7,249.5 241.9,244.7" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="230.1,245.5 221.9,250.3 221.9,256.3 230.1,251.5" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="265.5,235.9 257.2,240.7 257.2,246.7 265.5,241.9" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="253.7,242.7 245.4,247.5 245.4,253.5 253.7,248.7" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="241.9,249.5 233.7,254.3 233.7,260.2 241.9,255.5" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="230.1,256.3 221.9,261.1 221.9,267.1 230.1,262.3" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="265.5,246.7 257.2,251.4 257.2,257.4 265.5,252.7" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="253.7,253.5 245.4,258.2 245.4,264.2 253.7,259.5" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="241.9,260.3 233.7,265.1 233.7,271.1 241.9,266.3" fill="#DFD8C9" opacity="0.75"/>
+      <polygon points="230.1,267.1 221.9,271.9 221.9,277.9 230.1,273.1" fill="#DFD8C9" opacity="0.75"/>
+      <ellipse cx="237.8" cy="254.9" rx="6.2" ry="4.4" fill="none" stroke="#D6574A" stroke-width="1.8"/>
+      <ellipse cx="244" cy="213.5" rx="3.4" ry="3.4" fill="#C9524A"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="office" data-hint="벽시계 · 오늘은 11월의 마지막 날" aria-label="벽시계">
+      <title>벽시계</title>
+      <ellipse cx="327.4" cy="169" rx="20" ry="20" fill="#000000" opacity="0.06"/>
+      <ellipse cx="326.4" cy="168" rx="20" ry="19" fill="#FFFDF6" stroke="#D8C9AE" stroke-width="1.4"/>
+      <polyline points="326.4,154 326.4,151.6" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="333.9,155.9 335.1,153.8" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="339.4,161 341.6,159.8" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="341.4,168 343.9,168" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="339.4,175 341.6,176.2" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="333.9,180.1 335.1,182.2" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="326.4,182 326.4,184.4" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="318.9,180.1 317.6,182.2" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="313.4,175 311.2,176.2" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="311.4,168 308.9,168" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="313.4,161 311.2,159.8" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="318.9,155.9 317.6,153.8" fill="none" stroke="#B9A98E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="326.4,168 332.4,161" fill="none" stroke="#6E5B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="326.4,168 317.4,165" fill="none" stroke="#6E5B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="326.4" cy="168" rx="1.6" ry="1.6" fill="#6E5B47"/>
+      </g>
+      <polygon points="400,477.5 478,522.6 400,567.6 322,522.6" fill="#EBC9A6"/>
+      <polygon points="400,487 461.5,522.5 400,558.1 338.5,522.5" fill="#F2D9BC"/>
+      <polygon points="400,477.5 478,522.6 400,567.6 322,522.6" fill="none" stroke="#D3A87F" stroke-width="1.2" stroke-linejoin="round" opacity="0.9"/>
+      <g class="hotspot" role="button" tabindex="0" data-target="content" data-hint="책장 · 파트너스 준수사항" aria-label="책장">
+      <title>책장</title>
+      <polygon points="523.6,343.3 632.6,406.2 594.3,428.3 485.4,365.4" fill="#000000" opacity="0.07"/>
+      <polygon points="631.1,405.6 595.8,426.1 595.8,321.1 631.1,300.6" fill="#A8815A" stroke="#9C7752" stroke-width="0.8" stroke-linejoin="round"/>
+      <polygon points="525.1,239.4 631.1,300.6 595.8,321.1 489.8,259.9" fill="#CCA47A" stroke="#9C7752" stroke-width="0.8" stroke-linejoin="round"/>
+      <polygon points="489.8,364.9 595.8,426.1 595.8,321.1 489.8,259.9" fill="#7E5F45"/>
+      <polygon points="489.8,361.2 595.8,422.4 595.8,418.9 489.8,357.7" fill="#B98F63" stroke="#8F6B49" stroke-width="0.7" stroke-linejoin="round"/>
+      <polygon points="489.8,328.9 595.8,390.1 595.8,386.5 489.8,325.2" fill="#B98F63" stroke="#8F6B49" stroke-width="0.7" stroke-linejoin="round"/>
+      <polygon points="489.8,296.5 595.8,357.7 595.8,354.1 489.8,292.9" fill="#B98F63" stroke="#8F6B49" stroke-width="0.7" stroke-linejoin="round"/>
+      <polygon points="489.8,262.9 595.8,324.1 595.8,320.5 489.8,259.2" fill="#B98F63" stroke="#8F6B49" stroke-width="0.7" stroke-linejoin="round"/>
+      <polygon points="493.3,359.7 497.2,361.9 497.2,344 493.3,341.8" fill="#E09B62"/>
+      <polygon points="503,365.3 508.3,368.4 508.3,351 503,347.9" fill="#B98CC0"/>
+      <polygon points="514.1,371.7 518.5,374.2 518.5,357.4 514.1,354.8" fill="#8FBF9F"/>
+      <polygon points="519.5,374.8 523.2,376.9 523.2,355.3 519.5,353.2" fill="#D8776B"/>
+      <polygon points="524.2,377.5 527.5,379.4 527.5,360.9 524.2,359" fill="#E09B62"/>
+      <polygon points="528.6,380 531.7,381.8 531.7,359.9 528.6,358.1" fill="#D8776B"/>
+      <polygon points="532.7,382.4 535.8,384.2 535.8,359.7 532.7,358" fill="#E3B85C"/>
+      <polygon points="536.8,384.8 541.4,387.4 541.4,365.6 536.8,363" fill="#B98CC0"/>
+      <polygon points="542.4,388 545.9,390 545.9,368.1 542.4,366.1" fill="#E09B62"/>
+      <polygon points="546.9,390.6 550.1,392.5 550.1,369.4 546.9,367.5" fill="#B98CC0"/>
+      <polygon points="555.9,395.8 559.4,397.9 559.4,375 555.9,373" fill="#8FBF9F"/>
+      <polygon points="560.4,398.5 564.8,400.9 564.8,375.9 560.4,373.4" fill="#E3B85C"/>
+      <polygon points="565.8,401.5 571.1,404.6 571.1,381.6 565.8,378.5" fill="#7FA9C9"/>
+      <polygon points="576.8,407.9 580.6,410.1 580.6,389 576.8,386.8" fill="#E3B85C"/>
+      <polygon points="581.7,410.7 585.5,412.9 585.5,387.3 581.7,385.1" fill="#D8776B"/>
+      <polygon points="586.5,413.5 589.9,415.5 589.9,395.8 586.5,393.8" fill="#8FBF9F"/>
+      <polygon points="493.3,327.3 499.1,330.6 499.1,313.4 493.3,310.1" fill="#B98CC0"/>
+      <polygon points="500.1,331.2 505.7,334.4 505.7,315 500.1,311.8" fill="#E09B62"/>
+      <polygon points="506.7,335 511.1,337.5 511.1,313.6 506.7,311.1" fill="#D8776B"/>
+      <polygon points="512.1,338.1 517.8,341.4 517.8,320.5 512.1,317.2" fill="#E09B62"/>
+      <polygon points="523.6,344.8 528.7,347.7 528.7,328.3 523.6,325.4" fill="#B98CC0"/>
+      <polygon points="529.7,348.3 535.1,351.4 535.1,332.3 529.7,329.2" fill="#8FBF9F"/>
+      <polygon points="536.1,352 540.1,354.3 540.1,329 536.1,326.7" fill="#E3B85C"/>
+      <polygon points="545.8,357.6 549.1,359.5 549.1,342.4 545.8,340.6" fill="#6FA8A0"/>
+      <polygon points="550.1,360.1 555.3,363 555.3,342.8 550.1,339.9" fill="#6FA8A0"/>
+      <polygon points="556.3,363.6 559.7,365.6 559.7,345.4 556.3,343.4" fill="#E3B85C"/>
+      <polygon points="560.7,366.2 566.1,369.3 566.1,344.8 560.7,341.7" fill="#E3B85C"/>
+      <polygon points="567.1,369.9 573,373.3 573,350.4 567.1,347.1" fill="#8FBF9F"/>
+      <polygon points="574,373.9 577.4,375.8 577.4,357.7 574,355.7" fill="#7FA9C9"/>
+      <polygon points="578.4,376.4 581.4,378.2 581.4,353.9 578.4,352.2" fill="#7FA9C9"/>
+      <polygon points="582.4,378.7 585.4,380.5 585.4,360.1 582.4,358.4" fill="#E3B85C"/>
+      <polygon points="586.4,381.1 590.3,383.3 590.3,365.6 586.4,363.4" fill="#6FA8A0"/>
+      <polygon points="493.3,294.9 498.1,297.6 498.1,274.9 493.3,272.1" fill="#D8776B"/>
+      <polygon points="499.1,298.2 504.6,301.4 504.6,276.1 499.1,272.9" fill="#E09B62"/>
+      <polygon points="505.7,302 509.8,304.4 509.8,284.2 505.7,281.8" fill="#D8776B"/>
+      <polygon points="510.8,305 514.9,307.4 514.9,289.1 510.8,286.7" fill="#7FA9C9"/>
+      <polygon points="515.9,307.9 519.2,309.8 519.2,287.7 515.9,285.9" fill="#D8776B"/>
+      <polygon points="524.9,313.2 528.3,315.1 528.3,297.7 524.9,295.7" fill="#E3B85C"/>
+      <polygon points="529.4,315.7 532.5,317.5 532.5,299.1 529.4,297.3" fill="#8FBF9F"/>
+      <polygon points="538.3,320.8 541.9,323 541.9,303.2 538.3,301.1" fill="#E3B85C"/>
+      <polygon points="543,323.6 546.3,325.5 546.3,304.4 543,302.5" fill="#8FBF9F"/>
+      <polygon points="547.3,326.1 551.2,328.3 551.2,310.4 547.3,308.2" fill="#E09B62"/>
+      <polygon points="552.2,328.9 555.9,331 555.9,306.8 552.2,304.7" fill="#7FA9C9"/>
+      <polygon points="556.9,331.6 560.5,333.7 560.5,308.3 556.9,306.3" fill="#E3B85C"/>
+      <polygon points="566.2,337 570.8,339.6 570.8,322.9 566.2,320.2" fill="#B98CC0"/>
+      <polygon points="571.8,340.2 576.6,343 576.6,325.7 571.8,322.9" fill="#6FA8A0"/>
+      <polygon points="577.7,343.6 581.7,345.9 581.7,327.9 577.7,325.5" fill="#6FA8A0"/>
+      <polygon points="582.7,346.5 587.3,349.1 587.3,328 582.7,325.3" fill="#E09B62"/>
+      <polygon points="588.3,349.7 593.6,352.8 593.6,327.1 588.3,324.1" fill="#6FA8A0"/>
+      <polygon points="524.5,247.3 545.1,259.2 529.5,268.2 508.9,256.3" fill="#D8776B"/>
+      <polygon points="545.1,261.9 529.5,270.9 529.5,268.2 545.1,259.2" fill="#D8776B"/>
+      <polygon points="508.9,259 529.5,270.9 529.5,268.2 508.9,256.3" fill="#D8776B"/>
+      <polygon points="525.4,245.1 544,255.8 528.4,264.8 509.8,254.1" fill="#7FA9C9"/>
+      <polygon points="544,258.5 528.4,267.5 528.4,264.8 544,255.8" fill="#7FA9C9"/>
+      <polygon points="509.8,256.8 528.4,267.5 528.4,264.8 509.8,254.1" fill="#7FA9C9"/>
+      <polygon points="526.3,242.9 542.8,252.4 527.2,261.4 510.7,251.9" fill="#E3B85C"/>
+      <polygon points="542.8,255.1 527.2,264.1 527.2,261.4 542.8,252.4" fill="#E3B85C"/>
+      <polygon points="510.7,254.6 527.2,264.1 527.2,261.4 510.7,251.9" fill="#E3B85C"/>
+      <ellipse cx="583.1" cy="318.7" rx="13" ry="5" fill="#000000" opacity="0.05"/>
+      <polygon points="574.1,294.7 592.1,294.7 589.6,312.7 576.6,312.7" fill="#D08A66" stroke="#B4704F" stroke-width="0.8" stroke-linejoin="round"/>
+      <ellipse cx="577.1" cy="284.7" rx="9" ry="7" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="575.1" cy="282.7" rx="5" ry="3.9" fill="#8CC79B" opacity="0.85"/>
+      <ellipse cx="588.1" cy="281.7" rx="8" ry="6" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="586.1" cy="279.7" rx="4.4" ry="3.3" fill="#8CC79B" opacity="0.85"/>
+      <ellipse cx="583.1" cy="274.7" rx="9.5" ry="7.5" fill="#6EB182" opacity="0.95"/>
+      <ellipse cx="581.1" cy="272.7" rx="5.2" ry="4.1" fill="#8CC79B" opacity="0.85"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="content" data-hint="책상 · 블로그·파트너스" aria-label="책상">
+      <title>책상</title>
+      <polygon points="323.5,375.7 456.5,452.5 410,479.4 276.9,402.5" fill="#000000" opacity="0.08"/>
+      <polygon points="292.2,362.2 296.4,364.5 292.2,366.9 288.1,364.5" fill="#8F6743"/>
+      <polygon points="296.4,401.7 292.2,404.1 292.2,366.9 296.4,364.5" fill="#8F6743"/>
+      <polygon points="288.1,401.7 292.2,404.1 292.2,366.9 288.1,364.5" fill="#8F6743"/>
+      <polygon points="411.2,430.8 415.3,433.2 411.2,435.6 407.1,433.2" fill="#8F6743"/>
+      <polygon points="415.3,470.4 411.2,472.8 411.2,435.6 415.3,433.2" fill="#8F6743"/>
+      <polygon points="407.1,470.4 411.2,472.8 411.2,435.6 407.1,433.2" fill="#8F6743"/>
+      <polygon points="329.3,340.7 333.5,343.1 329.3,345.5 325.2,343.1" fill="#8F6743"/>
+      <polygon points="333.5,380.3 329.3,382.7 329.3,345.5 333.5,343.1" fill="#8F6743"/>
+      <polygon points="325.2,380.3 329.3,382.7 329.3,345.5 325.2,343.1" fill="#8F6743"/>
+      <polygon points="448.3,409.4 452.4,411.8 448.3,414.2 444.2,411.8" fill="#8F6743"/>
+      <polygon points="452.4,449 448.3,451.4 448.3,414.2 452.4,411.8" fill="#8F6743"/>
+      <polygon points="444.2,449 448.3,451.4 448.3,414.2 444.2,411.8" fill="#8F6743"/>
+      <polygon points="417.7,395.4 447.1,412.4 417.7,429.4 388.2,412.4" fill="#DDB488"/>
+      <polygon points="447.1,438.5 417.7,455.5 417.7,429.4 447.1,412.4" fill="#A67C52"/>
+      <polygon points="388.2,438.5 417.7,455.5 417.7,429.4 388.2,412.4" fill="#C2966B"/>
+      <polyline points="435.8,426.4 425.5,432.4" fill="none" stroke="#8E6640" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="435.8,436.6 425.5,442.6" fill="none" stroke="#8E6640" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="329.3,335.7 455.9,408.8 411.8,434.3 285.2,361.2" fill="#DDB488"/>
+      <polygon points="455.9,412.7 411.8,438.2 411.8,434.3 455.9,408.8" fill="#A67C52"/>
+      <polygon points="285.2,365.1 411.8,438.2 411.8,434.3 285.2,361.2" fill="#C2966B"/>
+      <polyline points="322,345 439.7,413" fill="none" stroke="#C99B70" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+      <polyline points="307.3,353.5 425,421.5" fill="none" stroke="#C99B70" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+      <polyline points="292.5,362 410.3,430" fill="none" stroke="#C99B70" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+      </g>
+      <polygon points="323.5,415.2 325.2,416.2 323.5,417.3 321.7,416.2" fill="#6E5B45"/>
+      <polygon points="325.2,439.3 323.5,440.4 323.5,417.3 325.2,416.2" fill="#5C4B38"/>
+      <polygon points="321.7,439.3 323.5,440.4 323.5,417.3 321.7,416.2" fill="#6E5B45"/>
+      <polygon points="347,428.8 348.8,429.8 347,430.9 345.2,429.8" fill="#6E5B45"/>
+      <polygon points="348.8,452.9 347,454 347,430.9 348.8,429.8" fill="#5C4B38"/>
+      <polygon points="345.2,452.9 347,454 347,430.9 345.2,429.8" fill="#6E5B45"/>
+      <polygon points="307.3,424.6 309,425.6 307.3,426.6 305.5,425.6" fill="#6E5B45"/>
+      <polygon points="309,448.7 307.3,449.7 307.3,426.6 309,425.6" fill="#5C4B38"/>
+      <polygon points="305.5,448.7 307.3,449.7 307.3,426.6 305.5,425.6" fill="#6E5B45"/>
+      <polygon points="330.8,438.2 332.6,439.2 330.8,440.2 329,439.2" fill="#6E5B45"/>
+      <polygon points="332.6,462.3 330.8,463.3 330.8,440.2 332.6,439.2" fill="#5C4B38"/>
+      <polygon points="329,462.3 330.8,463.3 330.8,440.2 329,439.2" fill="#6E5B45"/>
+      <ellipse cx="323.5" cy="437.3" rx="4" ry="2.6" fill="#4A4036"/>
+      <ellipse cx="348.5" cy="451.8" rx="4" ry="2.6" fill="#4A4036"/>
+      <ellipse cx="305.8" cy="447.5" rx="4" ry="2.6" fill="#4A4036"/>
+      <ellipse cx="330.8" cy="462" rx="4" ry="2.6" fill="#4A4036"/>
+      <polygon points="323.5,406.5 352.9,423.5 330.8,436.2 301.4,419.2" fill="#8FC0AC"/>
+      <polygon points="352.9,429.5 330.8,442.2 330.8,436.2 352.9,423.5" fill="#6A9B88"/>
+      <polygon points="301.4,425.2 330.8,442.2 330.8,436.2 301.4,419.2" fill="#79AB97"/>
+      <polygon points="307,386.8 333.5,402.1 329.3,404.5 302.8,389.2" fill="#8FC0AC"/>
+      <polygon points="333.5,433 329.3,435.4 329.3,404.5 333.5,402.1" fill="#6A9B88"/>
+      <polygon points="302.8,420.1 329.3,435.4 329.3,404.5 302.8,389.2" fill="#79AB97"/>
+      <polyline points="306.7,413.9 325.5,424.8" fill="none" stroke="#6A9B88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+      <polygon points="316.4,399 318.2,400 309.3,405.1 307.6,404.1" fill="#A7CFBD"/>
+      <polygon points="318.2,410.2 309.3,415.3 309.3,405.1 318.2,400" fill="#79AB97"/>
+      <polygon points="307.6,414.3 309.3,415.3 309.3,405.1 307.6,404.1" fill="#8FC0AC"/>
+      <polygon points="346.4,416.4 348.2,417.4 339.4,422.5 337.6,421.5" fill="#A7CFBD"/>
+      <polygon points="348.2,427.6 339.4,432.7 339.4,422.5 348.2,417.4" fill="#79AB97"/>
+      <polygon points="337.6,431.7 339.4,432.7 339.4,422.5 337.6,421.5" fill="#8FC0AC"/>
+      <g class="hotspot" role="button" tabindex="0" data-target="economy" data-hint="모니터 · 오늘의 경제 이슈" aria-label="듀얼 모니터">
+      <title>듀얼 모니터</title>
+      <polygon points="348.5,352.4 359.1,358.5 351.1,363.1 340.5,357" fill="#8B939B"/>
+      <polygon points="359.1,360.3 351.1,364.9 351.1,363.1 359.1,358.5" fill="#6E767E"/>
+      <polygon points="340.5,358.8 351.1,364.9 351.1,363.1 340.5,357" fill="#8B939B"/>
+      <polygon points="349.4,350.1 355.3,353.5 352.3,355.2 346.4,351.8" fill="#8B939B"/>
+      <polygon points="355.3,359.8 352.3,361.5 352.3,355.2 355.3,353.5" fill="#6E767E"/>
+      <polygon points="346.4,358.1 352.3,361.5 352.3,355.2 346.4,351.8" fill="#8B939B"/>
+      <polygon points="337.6,297.6 377.3,320.6 369.7,325 329.9,302.1" fill="#8B939B"/>
+      <polygon points="377.3,364.4 369.7,368.8 369.7,325 377.3,320.6" fill="#6E767E"/>
+      <polygon points="329.9,345.9 369.7,368.8 369.7,325 329.9,302.1" fill="#6E767E"/>
+      <polygon points="332,305.9 367.6,326.5 367.6,364.9 332,344.4" fill="#D9EFE3" stroke="#C9DED3" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="333.1,307.5 366.4,326.8 366.4,331.6 333.1,312.3" fill="#3E5B54"/>
+      <polygon points="336.1,338.3 342.6,337 349.3,343.3 356.1,339.4 362.6,345.5 367.9,340.8 367.9,361.2 336.1,342.8" fill="#8FD3AE" opacity="0.35"/>
+      <polyline points="336.1,338.3 342.6,337 349.3,343.3 356.1,339.4 362.6,345.5 367.9,340.8" fill="none" stroke="#3E9E6E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="336.1" cy="338.3" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <ellipse cx="342.6" cy="337" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <ellipse cx="349.3" cy="343.3" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <ellipse cx="356.1" cy="339.4" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <ellipse cx="362.6" cy="345.5" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <ellipse cx="367.9" cy="340.8" rx="2.2" ry="2.2" fill="#2F7F58"/>
+      <polyline points="336.1,342.8 368.5,361.5" fill="none" stroke="#A9C4B6" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="391.2,377.1 401.8,383.2 393.8,387.8 383.2,381.7" fill="#8B939B"/>
+      <polygon points="401.8,385 393.8,389.6 393.8,387.8 401.8,383.2" fill="#6E767E"/>
+      <polygon points="383.2,383.5 393.8,389.6 393.8,387.8 383.2,381.7" fill="#8B939B"/>
+      <polygon points="392.1,374.8 397.9,378.2 395,379.9 389.1,376.5" fill="#8B939B"/>
+      <polygon points="397.9,384.5 395,386.2 395,379.9 397.9,378.2" fill="#6E767E"/>
+      <polygon points="389.1,382.8 395,386.2 395,379.9 389.1,376.5" fill="#8B939B"/>
+      <polygon points="380.3,322.3 420,345.2 412.4,349.7 372.6,326.7" fill="#8B939B"/>
+      <polygon points="420,389 412.4,393.5 412.4,349.7 420,345.2" fill="#6E767E"/>
+      <polygon points="372.6,370.5 412.4,393.5 412.4,349.7 372.6,326.7" fill="#6E767E"/>
+      <polygon points="374.7,330.6 410.3,351.2 410.3,389.6 374.7,369" fill="#D9EFE3" stroke="#C9DED3" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="375.8,332.2 409.1,351.4 409.1,356.2 375.8,337" fill="#3E5B54"/>
+      <polygon points="379.4,355.8 405.6,371 405.6,373.4 379.4,358.2" fill="#3E9E6E" opacity="0.85"/>
+      <polygon points="379.4,359.7 402.3,373 402.3,374.2 379.4,360.9" fill="#B9D6C6" opacity="0.8"/>
+      <polygon points="379.4,363 405.6,378.2 405.6,380.6 379.4,365.4" fill="#7FB79A" opacity="0.9"/>
+      <polygon points="379.4,366.9 402.3,380.2 402.3,381.4 379.4,368.1" fill="#B9D6C6" opacity="0.8"/>
+      <polygon points="379.4,370.2 405.6,385.4 405.6,387.8 379.4,372.6" fill="#7FB79A" opacity="0.9"/>
+      <polygon points="379.4,374.1 402.3,387.4 402.3,388.6 379.4,375.3" fill="#B9D6C6" opacity="0.8"/>
+      <polygon points="379.4,377.4 405.6,392.6 405.6,395 379.4,379.8" fill="#7FB79A" opacity="0.9"/>
+      <polygon points="379.4,381.3 402.3,394.6 402.3,395.8 379.4,382.5" fill="#B9D6C6" opacity="0.8"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="content" data-hint="책상 · 블로그·파트너스" aria-label="키보드">
+      <title>키보드</title>
+      <polygon points="330.2,363.7 387.6,396.8 374.7,404.3 317.3,371.2" fill="#E8E2D6"/>
+      <polygon points="387.6,398.9 374.7,406.4 374.7,404.3 387.6,396.8" fill="#CFC7B8"/>
+      <polygon points="317.3,373.3 374.7,406.4 374.7,404.3 317.3,371.2" fill="#D8D1C3"/>
+      <polyline points="332.3,367.4 380.9,395.5" fill="none" stroke="#B9B1A1" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="328.8,369.5 377.3,397.5" fill="none" stroke="#B9B1A1" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="325.2,371.5 373.8,399.6" fill="none" stroke="#B9B1A1" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="389.7" cy="403.1" rx="6" ry="5.5" fill="#E8E2D6" stroke="#CFC7B8" stroke-width="0.8"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="content" data-hint="노트 · 블로그·파트너스" aria-label="노트와 펜">
+      <title>노트와 펜</title>
+      <polygon points="416.8,399.3 435.9,410.4 417.1,421.2 397.9,410.2" fill="#FFFDF4"/>
+      <polygon points="435.9,411.9 417.1,422.7 417.1,421.2 435.9,410.4" fill="#D8CFB8"/>
+      <polygon points="397.9,411.7 417.1,422.7 417.1,421.2 397.9,410.2" fill="#E7DFCB"/>
+      <polyline points="412.4,404.1 427.1,412.6" fill="none" stroke="#C7BFA9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="408.2,406.5 423,415" fill="none" stroke="#C7BFA9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="404.1,408.9 418.8,417.4" fill="none" stroke="#C7BFA9" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="415.9,402 430.6,410.5" fill="none" stroke="#D6574A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="386.8,414.6 416.2,423.1" fill="none" stroke="#4E6A8F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="387.8,414.6 390.8,412.6" fill="none" stroke="#2F4A63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g class="hotspot" role="button" tabindex="0" data-target="office" data-hint="포바: 커피 한 모금 하고 다시 볼까요?" aria-label="커피잔">
+      <title>커피잔</title>
+      <ellipse cx="436.5" cy="417.8" rx="11" ry="4.5" fill="#000000" opacity="0.07"/>
+      <polygon points="427.3,403.8 445.7,403.8 443.9,417.8 429.1,417.8" fill="#FFFDF8" stroke="#DDD2BE" stroke-width="0.9" stroke-linejoin="round"/>
+      <polygon points="439.5,405.8 445.7,405.8 443.9,417.8 438.5,417.8" fill="#E7DECF" opacity="0.8"/>
+      <ellipse cx="436.5" cy="403.8" rx="9.2" ry="4.2" fill="#FFFFFF" stroke="#DDD2BE" stroke-width="0.9"/>
+      <ellipse cx="436.5" cy="403.8" rx="7.2" ry="3.1" fill="#6A4632" opacity="0.9"/>
+      <path d="M 445.7 406.8 C 451.5 406.8, 451.5 415.8, 444.7 416.8" fill="none" stroke="#DDD2BE" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 433.5 390.8 C 438.5 384.8, 429.5 378.8, 434.5 372.8 C 437.5 366.8, 431.5 360.8, 435.5 354.8" fill="none" stroke="#CBBFB1" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 439.5 390.8 C 444.5 384.8, 435.5 378.8, 440.5 372.8 C 443.5 366.8, 437.5 360.8, 441.5 354.8" fill="none" stroke="#CBBFB1" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+      </g>
+      <ellipse cx="461.8" cy="504.8" rx="18" ry="6" fill="#000000" opacity="0.07"/>
+      <polygon points="446.3,474.8 477.3,474.8 473.3,504.8 450.3,504.8" fill="#C9B7A4" stroke="#B5A18C" stroke-width="0.9" stroke-linejoin="round"/>
+      <polygon points="465.8,474.8 477.3,474.8 473.3,504.8 463.8,504.8" fill="#AA9681" opacity="0.45"/>
+      <ellipse cx="461.8" cy="474.8" rx="15.5" ry="6.4" fill="#E3D6C6" stroke="#B5A18C" stroke-width="0.9"/>
+      <ellipse cx="461.8" cy="474.8" rx="12.1" ry="4.4" fill="#9A8674" opacity="0.55"/>
+      <ellipse cx="461.8" cy="504.8" rx="11.5" ry="4.6" fill="#AA9681" stroke="#B5A18C" stroke-width="0.9"/>
+      <polyline points="455,477.8 456.6,502.8" fill="none" stroke="#B5A18C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+      <polyline points="461.8,477.8 461.8,502.8" fill="none" stroke="#B5A18C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+      <polyline points="468.6,477.8 467,502.8" fill="none" stroke="#B5A18C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+      <ellipse cx="205.7" cy="427.5" rx="26" ry="9" fill="#000000" opacity="0.07"/>
+      <polygon points="185.7,417.5 225.7,421.5 219.7,449.5 191.7,445.5" fill="#D08A66" stroke="#B4704F" stroke-width="0.9" stroke-linejoin="round"/>
+      <polygon points="207.7,419.5 225.7,421.5 219.7,449.5 206.7,448.5" fill="#B4704F" opacity="0.55"/>
+      <ellipse cx="205.7" cy="417.5" rx="20" ry="9" fill="#E09B78" stroke="#B4704F" stroke-width="0.9"/>
+      <ellipse cx="205.7" cy="417.5" rx="16" ry="6.5" fill="#7A5A45" opacity="0.6"/>
+      <polyline points="205.7,415.5 203.7,365.5" fill="none" stroke="#4C8F63" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="204.7,389.5 181.7,363.5" fill="none" stroke="#4C8F63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="204.7,379.5 227.7,351.5" fill="none" stroke="#4C8F63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="179.7" cy="367.5" rx="17" ry="9" fill="#6EB182" stroke="#4C8F63" stroke-width="0.7" opacity="0.97"/>
+      <ellipse cx="177.7" cy="366.5" rx="8.5" ry="4.5" fill="#8CC79B" opacity="0.75"/>
+      <ellipse cx="229.7" cy="357.5" rx="18" ry="10" fill="#6EB182" stroke="#4C8F63" stroke-width="0.7" opacity="0.97"/>
+      <ellipse cx="227.7" cy="356.5" rx="9" ry="5" fill="#8CC79B" opacity="0.75"/>
+      <ellipse cx="199.7" cy="351.5" rx="16" ry="9" fill="#6EB182" stroke="#4C8F63" stroke-width="0.7" opacity="0.97"/>
+      <ellipse cx="197.7" cy="350.5" rx="8" ry="4.5" fill="#8CC79B" opacity="0.75"/>
+      <ellipse cx="215.7" cy="377.5" rx="15" ry="8" fill="#6EB182" stroke="#4C8F63" stroke-width="0.7" opacity="0.97"/>
+      <ellipse cx="213.7" cy="376.5" rx="7.5" ry="4" fill="#8CC79B" opacity="0.75"/>
+      <ellipse cx="187.7" cy="383.5" rx="14" ry="8" fill="#6EB182" stroke="#4C8F63" stroke-width="0.7" opacity="0.97"/>
+      <ellipse cx="185.7" cy="382.5" rx="7" ry="4" fill="#8CC79B" opacity="0.75"/>
+      <g class="hotspot" role="button" tabindex="0" data-target="office" data-hint="포바 · 오늘도 같이 해요" aria-label="포바">
+      <title>포바</title>
+      <ellipse cx="395.6" cy="537.5" rx="34" ry="11" fill="#000000" opacity="0.09"/>
+      <ellipse cx="395.6" cy="537.5" rx="24" ry="7.5" fill="#000000" opacity="0.06"/>
+      <rect x="348.4" y="436.3" width="94.4" height="36.4" rx="17.2" fill="#3B9A6B"/>
+      <rect x="354.4" y="464.3" width="20.4" height="66.4" rx="10.2" fill="#3B9A6B"/>
+      <rect x="416.4" y="464.3" width="20.4" height="66.4" rx="10.2" fill="#3B9A6B"/>
+      <rect x="352.4" y="506.3" width="86.4" height="24.4" rx="12.2" fill="#3B9A6B"/>
+      <rect x="351.6" y="439.5" width="88" height="30" rx="14" fill="#4CAF7D"/>
+      <rect x="357.6" y="467.5" width="14" height="60" rx="7" fill="#4CAF7D"/>
+      <rect x="419.6" y="467.5" width="14" height="60" rx="7" fill="#4CAF7D"/>
+      <rect x="355.6" y="509.5" width="80" height="18" rx="9" fill="#4CAF7D"/>
+      <rect x="351.6" y="439.5" width="88" height="30" rx="14" fill="#4CAF7D" opacity="0"/>
+      <rect x="357.6" y="467.5" width="14" height="60" rx="7" fill="#4CAF7D" opacity="0"/>
+      <rect x="419.6" y="467.5" width="14" height="60" rx="7" fill="#4CAF7D" opacity="0"/>
+      <rect x="355.6" y="509.5" width="80" height="18" rx="9" fill="#4CAF7D" opacity="0"/>
+      <polyline points="395.6,439.5 395.6,428.5" fill="none" stroke="#3B9A6B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="395.6" cy="425.5" rx="4.8" ry="4.8" fill="#7ED0A6"/>
+      <ellipse cx="394.3" cy="423.9" rx="1.6" ry="1.6" fill="#FFFFFF" opacity="0.85"/>
+      <ellipse cx="380.6" cy="454.5" rx="5.8" ry="6.4" fill="#FFFFFF"/>
+      <ellipse cx="381.2" cy="455.2" rx="2.8" ry="3.2" fill="#2F4A3E"/>
+      <ellipse cx="379.3" cy="452.6" rx="1.2" ry="1.2" fill="#FFFFFF"/>
+      <ellipse cx="410.6" cy="454.5" rx="5.8" ry="6.4" fill="#FFFFFF"/>
+      <ellipse cx="411.2" cy="455.2" rx="2.8" ry="3.2" fill="#2F4A3E"/>
+      <ellipse cx="409.3" cy="452.6" rx="1.2" ry="1.2" fill="#FFFFFF"/>
+      <path d="M 390.6 463.5 q 5 6 10 0" fill="none" stroke="#3B9A6B" stroke-width="2.0" stroke-linecap="round" opacity="0.9"/>
+      <ellipse cx="363.6" cy="462.5" rx="4" ry="2.6" fill="#F2A0A0" opacity="0.45"/>
+      <ellipse cx="427.6" cy="462.5" rx="4" ry="2.6" fill="#F2A0A0" opacity="0.45"/>
+      </g>
+      <polygon points="338.1,430.7 339.2,434.6 343.1,435.7 339.2,436.8 338.1,440.7 337,436.8 333.1,435.7 337,434.6" fill="#F6D26E" opacity="0.92"/>
+      <polygon points="446.1,440.1 446.9,442.9 449.7,443.7 446.9,444.5 446.1,447.3 445.3,444.5 442.5,443.7 445.3,442.9" fill="#F6D26E" opacity="0.92"/>
+      <polygon points="432.1,422.9 432.7,425.1 434.9,425.7 432.7,426.3 432.1,428.5 431.5,426.3 429.3,425.7 431.5,425.1" fill="#F6D26E" opacity="0.92"/>
+      </svg>
+    </div>
+
+    <div class="hint" id="sceneHint">
+      <span>🖱️</span><span id="hintText">포바가 정리한 방이에요. 물건을 누르면 그 자리로 이동합니다.</span>
+    </div>
+
+    <div class="chips">
+      <button class="chip" type="button" data-target="economy" data-hint="모니터 · 오늘의 경제 이슈"><span class="e">🖥️</span>모니터 · 경제</button>
+      <button class="chip" type="button" data-target="content" data-hint="책상과 노트 · 블로그·파트너스"><span class="e">📝</span>노트 · 블로그</button>
+      <button class="chip" type="button" data-target="schedule" data-hint="벽걸이 달력 · 연말 마감 일정"><span class="e">📅</span>달력 · 일정</button>
+      <button class="chip" type="button" data-target="content" data-hint="책장 · 파트너스 준수사항"><span class="e">📚</span>책장 · 준수사항</button>
+    </div>
+  </section>
+
+  <!-- ============ 2. 경제 이슈 ============ -->
+  <section class="card" id="economy">
+    <div class="sec-head">
+      <div>
+        <h2><span class="dot"></span>오늘의 경제 이슈</h2>
+        <p class="sub">2026년 11월 30일(월) 장중 기준 · 가장 최근 확인된 수치</p>
+      </div>
+      <span class="pill-note">출처 기사 11.27~11.30</span>
+    </div>
+
+    <div class="econ">
+
+      <article class="econ-card">
+        <div class="econ-head">
+          <span class="tag t-warm">증시 · 국내</span>
+          <span class="when">11/30 14:37 · 종가 확정 전</span>
+        </div>
+        <h3>코스피 5,100선 탈환 — 증안펀드 확대에 외국인 1.5조 순매수</h3>
+        <div class="fig"><b>5,151.48</b><span class="delta up">+235.80 (+4.80%)</span></div>
+        <ul>
+          <li>금융위원회가 이날 오전 긴급 점검회의에서 <b>증안펀드 확대</b>에 의견을 모으고, 금융권은 기존 <b>10조7,600억원</b> 출자금 납입을 시작했습니다.</li>
+          <li>외국인 <b>1조5,263억원 순매수</b>(기관·개인 순매도). 정오 12시16분 코스피200 선물 급등으로 <b>매수 사이드카</b> 발동.</li>
+          <li>직전 거래일(11/27) 코스피 <b>4,915.68</b>(+4.34%), 코스닥 <b>708.99</b>(+8.13%)로 이미 급반등한 상태였습니다. 확대 규모(20조원 관측)는 아직 공식 확정 전입니다.</li>
+        </ul>
+        <div class="src"><span>출처</span>
+          <a href="https://www.fnnews.com/news/202611301453479854" target="_blank" rel="noopener">파이낸셜뉴스(뉴스1) 11.30 14:53</a>·
+          <a href="https://www.newspim.com/news/view/20261130000928" target="_blank" rel="noopener">뉴스핌 14:49</a>
+        </div>
+      </article>
+
+      <article class="econ-card">
+        <div class="econ-head">
+          <span class="tag t-blue">환율</span>
+          <span class="when">11/30 15:10</span>
+        </div>
+        <h3>원·달러 1,320원대 — 7거래일 만에 내려왔다</h3>
+        <div class="fig"><b>1,324.80원</b><span class="delta down">−17.90원</span></div>
+        <ul>
+          <li>매매기준율 <b>1,324.80원</b>(전일 대비 17.90원 하락). 장중 <b>1,325원대</b>까지 내려 10월 27일 이후 최저를 찍었습니다.</li>
+          <li>오전 10시39분 1,344.3원까지 올랐다가 오후 급반락 — 코스피 급등·외국인 순매수와 <b>월말 수출업체 네고</b>가 하락 요인.</li>
+          <li>KB국민은행은 12월 FOMC 경계와 연말 배당 역송금(하이닉스 외국인 배당 52억달러 등)을 <b>상방 재료</b>로 꼽았습니다.</li>
+        </ul>
+        <div class="src"><span>출처</span>
+          <a href="https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgtPopup.do" target="_blank" rel="noopener">한국무역협회 매매기준율</a>·
+          <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02689606645650968" target="_blank" rel="noopener">이데일리 14:33</a>·
+          <a href="https://kbthink.com/investment/fx/daily/261130.html" target="_blank" rel="noopener">KB 11.30</a>
+        </div>
+      </article>
+
+      <article class="econ-card">
+        <div class="econ-head">
+          <span class="tag t-green">금리</span>
+          <span class="when">11/26 금통위</span>
+        </div>
+        <h3>한국은행 기준금리 3.25% 인상 — 내년 성장률 전망 4.1%로</h3>
+        <div class="fig"><b>3.25%</b><span class="delta up">+0.25%p</span></div>
+        <ul>
+          <li>11/26 금통위가 연 3.00% → <b>3.25%</b>로 0.25%p 인상. 2027년 성장률 전망은 2.9% → <b>4.1%</b>로 대폭 올렸습니다(반도체 호황 반영).</li>
+          <li>국고채 3년물 <b>3.685%</b>, 10년물 <b>3.832%</b> (11/27 종가).</li>
+          <li>시장의 질문은 "12월에 올리느냐"에서 <b>"그 뒤 몇 번 더"</b>로 넘어갔습니다.</li>
+        </ul>
+        <div class="src"><span>출처</span>
+          <a href="https://daily-stock.kr/news-detail.php?date=2026-11-28" target="_blank" rel="noopener">데일리스탁 11.28</a>·
+          <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4447172" target="_blank" rel="noopener">연합인포맥스 11.30</a>·
+          <a href="http://www.fundratings.co.kr/financial/board/market_state" target="_blank" rel="noopener">주간리포트 11.27</a>
+        </div>
+      </article>
+
+      <article class="econ-card">
+        <div class="econ-head">
+          <span class="tag t-gold">글로벌</span>
+          <span class="when">12/9 FOMC</span>
+        </div>
+        <h3>12월 FOMC 25bp 인상 확률 98.4% — 12/4 고용보고서가 분수령</h3>
+        <div class="fig"><b>4.93%</b><span class="delta flat">미 10년물 · 지난주</span></div>
+        <ul>
+          <li>금리선물시장은 12/9 FOMC의 <b>25bp 인상 확률을 98.4%</b>로 반영. 10월 CPI는 3개월 연속 예상치를 웃돌고 근원 PCE는 3.3%.</li>
+          <li>12/4 11월 비농업 고용(예상 +8만명, 실업률 4.1%)이 연준 블랙아웃 속 마지막 핵심 지표입니다.</li>
+          <li>트럼프 행정부가 11/25 <b>14개 교역국 신규 관세</b> 계획을 발표해 물가·기업 실적 변수로 남아 있습니다.</li>
+        </ul>
+        <div class="src"><span>출처</span>
+          <a href="https://www.yna.co.kr/view/AKR20261129007400009" target="_blank" rel="noopener">연합뉴스 11.29</a>·
+          <a href="https://news.nate.com/view/20261130n04113" target="_blank" rel="noopener">이데일리 11.30</a>·
+          <a href="https://kbthink.com/investment/fx/daily/261130.html" target="_blank" rel="noopener">KB 11.30</a>
+        </div>
+      </article>
+
+    </div>
+    <p class="foot">수치는 인용 기사·공시에 적힌 값 그대로이며, '장중'으로 표시한 값은 확정 종가가 아닙니다. 투자 권유가 아닙니다.</p>
+  </section>
+
+  <!-- ============ 3. 블로그 · 쿠팡파트너스 ============ -->
+  <section class="card" id="content">
+    <div class="sec-head">
+      <div>
+        <h2><span class="dot" style="background:var(--warm)"></span>블로그 · 스레드 · 쿠팡파트너스</h2>
+        <p class="sub">문구는 복사해서 쓰고, 금지 표현은 올리기 전에 한 번 훑어보세요.</p>
+      </div>
+    </div>
+
+    <div class="copybox">
+      <div class="label">2026년 필수 공정위 문구</div>
+      <div class="phrase" id="phrase">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+      <div class="row">
+        <button class="btn btn-primary" type="button" id="copyBtn">문구 복사</button>
+        <button class="btn btn-ghost" type="button" id="insertBtn">초안에 넣기</button>
+        <span class="tiny">본문에 그대로, 링크 가까이에</span>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px">
+      <h3>금지 문구 체크리스트</h3>
+      <span class="count" id="checkCount">0 / 5 확인</span>
+    </div>
+    <ul class="checklist" id="checklist">
+      <li><input type="checkbox" id="c1" data-key="c1"><label for="c1"><b>"제공받을 수 있습니다"</b> 같은 추측·조건형 표현은 안 됩니다. → <b>"제공받습니다"</b>로 단정합니다.</label></li>
+      <li><input type="checkbox" id="c2" data-key="c2"><label for="c2"><b>"지금 달려", "마지막 기회", "품절 전 서둘러"</b> 같은 클릭 유도·과장 표현은 넣지 않습니다.</label></li>
+      <li><input type="checkbox" id="c3" data-key="c3"><label for="c3"><b>시험 부정행위와 연관된 상품</b>(대리시험·과제 대행 등)은 홍보하지 않습니다.</label></li>
+      <li><input type="checkbox" id="c4" data-key="c4"><label for="c4">써보지 않은 <b>후기·수익 인증</b>, 실제와 다른 사용 경험은 쓰지 않습니다.</label></li>
+      <li><input type="checkbox" id="c5" data-key="c5"><label for="c5">대가성 문구를 <b>빼먹거나 '더보기' 뒤에 숨기지</b> 않았는지 마지막으로 확인합니다.</label></li>
+    </ul>
+    <p class="foot">앞의 3가지는 요청받은 필수 항목, 뒤의 2가지는 일반적으로 지적되는 항목입니다. 최종 기준은 공정위 고시와 쿠팡파트너스 약관을 확인해 주세요.</p>
+
+    <div class="todo-wrap" style="border-top:1px solid var(--line2);margin-top:18px;padding-top:16px">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px">
+        <h3>글쓰기 스튜디오</h3>
+        <span class="saved" id="savedTag"></span>
+      </div>
+      <div class="tabs" role="tablist" aria-label="글쓰기 종류">
+        <button class="tab" type="button" role="tab" id="tab-thread" aria-controls="panel-thread" aria-selected="true" data-tab="thread">스레드 초안</button>
+        <button class="tab" type="button" role="tab" id="tab-blog" aria-controls="panel-blog" aria-selected="false" data-tab="blog">블로그 초안</button>
+        <button class="tab" type="button" role="tab" id="tab-ideas" aria-controls="panel-ideas" aria-selected="false" data-tab="ideas">글감 메모</button>
+      </div>
+
+      <div class="panel" id="panel-thread" role="tabpanel" aria-labelledby="tab-thread">
+        <div class="row" style="margin-bottom:8px">
+          <button class="btn btn-ghost" type="button" data-template="thread">템플릿 넣기</button>
+          <button class="btn btn-ghost" type="button" data-phrase="thread">파트너스 문구</button>
+          <button class="btn btn-ghost" type="button" data-clear="thread">비우기</button>
+        </div>
+        <textarea id="ta-thread" data-key="thread" placeholder="오늘 올릴 스레드 초안을 적어 두세요. 첫 줄은 훅, 그다음 3줄, 마지막에 링크."></textarea>
+      </div>
+
+      <div class="panel" id="panel-blog" role="tabpanel" aria-labelledby="tab-blog" hidden>
+        <div class="row" style="margin-bottom:8px">
+          <button class="btn btn-ghost" type="button" data-template="blog">템플릿 넣기</button>
+          <button class="btn btn-ghost" type="button" data-phrase="blog">파트너스 문구</button>
+          <button class="btn btn-ghost" type="button" data-clear="blog">비우기</button>
+        </div>
+        <textarea id="ta-blog" data-key="blog" placeholder="제목 → 도입 → 소제목 3개 → 마무리 순서로 채워 보세요."></textarea>
+      </div>
+
+      <div class="panel" id="panel-ideas" role="tabpanel" aria-labelledby="tab-ideas" hidden>
+        <div class="row" style="margin-bottom:8px">
+          <button class="btn btn-ghost" type="button" data-template="ideas">글감 예시 넣기</button>
+          <button class="btn btn-ghost" type="button" data-clear="ideas">비우기</button>
+        </div>
+        <textarea id="ta-ideas" data-key="ideas" placeholder="떠오른 글감을 한 줄씩. 예) 코스피 5,100 돌파를 30대 직장인 시각으로 / 건강검진 폐기능 검사 후기"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. 연말 일정 & 할 일 ============ -->
+  <section class="card" id="schedule">
+    <div class="sec-head">
+      <div>
+        <h2><span class="dot" style="background:var(--blue)"></span>연말 주요 일정</h2>
+        <p class="sub">놓치면 다음 해로 넘어가는 것들만 모았습니다.</p>
+      </div>
+      <span class="pill-note" id="todayPill">2026.11.30</span>
+    </div>
+
+    <div class="timeline">
+      <article class="sched today">
+        <div class="date-badge"><div class="m">11월</div><div class="d">30</div></div>
+        <div class="sched-body">
+          <div class="sched-title">근로·자녀장려금 기한 후 신청 <span class="dday now" data-due="2026-11-30">오늘 마감</span></div>
+          <div class="sched-meta">2025년 귀속분 · 홈택스 또는 손택스에서 신청</div>
+          <div class="sched-note">국세청 안내는 12/1까지로 보이지만 세무일정에는 11/30으로 표기돼 있어, 오늘 접수하는 쪽이 안전합니다.</div>
+          <div class="sched-meta"><a href="https://www.hometax.go.kr" target="_blank" rel="noopener">홈택스 열기</a></div>
+        </div>
+      </article>
+
+      <article class="sched">
+        <div class="date-badge"><div class="m">12월</div><div class="d">18</div></div>
+        <div class="sched-body">
+          <div class="sched-title">2026년 귀속 연말정산 미리보기 종료 <span class="dday soon" data-due="2026-12-18">D-18</span></div>
+          <div class="sched-meta">홈택스 · 운영 10.28 ~ 12.18</div>
+          <div class="sched-note">1~9월 카드 사용액과 예상 세액을 확인하는 마지막 날입니다. 12월 지출은 연말까지 반영되니 18일 이후에도 조정할 수 있습니다.</div>
+          <div class="sched-meta"><a href="https://www.korea.kr/news/cardnewsView.do?newsId=148974171" target="_blank" rel="noopener">국세청 안내 보기</a></div>
+        </div>
+      </article>
+
+      <article class="sched">
+        <div class="date-badge"><div class="m">12월</div><div class="d">31</div></div>
+        <div class="sched-body">
+          <div class="sched-title">2026년 무료 국가건강검진 <span class="dday later" data-due="2026-12-31">D-31</span></div>
+          <div class="sched-meta">국민건강보험공단 · 1988년생(짝수년도 출생자) 대상</div>
+          <div class="sched-note">2026년부터 일반건강검진에 폐기능 검사가 추가돼, 방문 전 검진기관의 장비 보유 여부를 확인해야 합니다.</div>
+          <div class="sched-meta"><a href="https://www.nhis.or.kr/nhis/healthin/retrieveExmdAdminSearch.do" target="_blank" rel="noopener">검진기관 찾기</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="todo-wrap">
+      <div class="todo-head">
+        <h3>할 일</h3>
+        <span class="count" id="todoCount">0 / 0 완료</span>
+      </div>
+      <div class="bar"><i id="todoBar"></i></div>
+      <ul class="todos" id="todoList"></ul>
+      <form class="add" id="addForm" autocomplete="off">
+        <input type="text" id="addInput" placeholder="할 일을 추가해 보세요" aria-label="새 할 일" maxlength="80">
+        <button class="btn btn-primary" type="submit">추가</button>
+      </form>
+      <p class="foot">체크한 내용은 이 브라우저에 저장됩니다. (홈 화면에 추가한 웹앱에서도 유지)</p>
+    </div>
+  </section>
+
+  <p class="foot-note">
+    포바가 김소라 님을 위해 만든 비서실입니다 · 2026.11.30<br>
+    아이폰 홈 화면에 두려면 <b>Safari → 공유 → 홈 화면에 추가</b>
+  </p>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var LS = {
+    thread: "poba.threads.v1",
+    blog: "poba.blog.v1",
+    ideas: "poba.ideas.v1",
+    todo: "poba.todos.v1",
+    check: "poba.checks.v1",
+    tab: "poba.tab.v1"
+  };
+  var PHRASE = "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
+
+  function get(k, d) {
+    try {
+      var raw = window.localStorage.getItem(k);
+      if (raw === null) return d;
+      return JSON.parse(raw);
+    } catch (e) { return d; }
+  }
+  function set(k, v) {
+    try { window.localStorage.setItem(k, JSON.stringify(v)); return true; }
+    catch (e) { return false; }
+  }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  /* ---------------- 토스트 ---------------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2400);
+  }
+
+  /* ---------------- 시계 ---------------- */
+  var WEEK = ["일", "월", "화", "수", "목", "금", "토"];
+  function renderClock() {
+    var d = new Date();
+    var txt = (d.getMonth() + 1) + "월 " + d.getDate() + "일 (" + WEEK[d.getDay()] + ") " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+    var el = document.getElementById("clock");
+    if (el) el.textContent = txt;
+  }
+
+  /* ---------------- D-day ---------------- */
+  function today0() {
+    var n = new Date();
+    return new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+  function dayDiff(dueStr) {
+    var p = dueStr.split("-");
+    var due = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    return Math.round((due.getTime() - today0().getTime()) / 86400000);
+  }
+  function ddayText(dueStr) {
+    var d = dayDiff(dueStr);
+    if (d === 0) return "오늘 마감";
+    if (d > 0) return "D-" + d;
+    return "D+" + (-d);
+  }
+  function ddayClass(dueStr) {
+    var d = dayDiff(dueStr);
+    if (d === 0) return "now";
+    if (d > 0 && d <= 21) return "soon";
+    if (d > 0) return "later";
+    return "past";
+  }
+  function renderDdays() {
+    $$("[data-due]").forEach(function (el) {
+      var due = el.getAttribute("data-due");
+      el.textContent = ddayText(due);
+      el.className = "dday " + ddayClass(due);
+    });
+    $$(".sched").forEach(function (el) {
+      var badge = el.querySelector("[data-due]");
+      if (!badge) return;
+      if (dayDiff(badge.getAttribute("data-due")) === 0) el.classList.add("today");
+      else el.classList.remove("today");
+    });
+    var pill = document.getElementById("todayPill");
+    if (pill) {
+      var n = new Date();
+      pill.textContent = n.getFullYear() + "." + pad(n.getMonth() + 1) + "." + pad(n.getDate());
+    }
+  }
+
+  /* ---------------- 그림 속 물건 ---------------- */
+  var hintText = document.getElementById("hintText");
+  var DEFAULT_HINT = "포바가 정리한 방이에요. 물건을 누르면 그 자리로 이동합니다.";
+
+  function go(target, hint) {
+    var el = document.getElementById(target);
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    el.classList.remove("flash");
+    void el.offsetWidth;
+    el.classList.add("flash");
+    setTimeout(function () { el.classList.remove("flash"); }, 1900);
+    if (hintText) hintText.innerHTML = hint ? "<b>" + hint + "</b>" : DEFAULT_HINT;
+    if (target === "office" && hint) toast(hint);
+  }
+
+  $$("[data-target]").forEach(function (el) {
+    var target = el.getAttribute("data-target");
+    var hint = el.getAttribute("data-hint") || "";
+    function act(e) {
+      e.preventDefault();
+      go(target, hint);
+    }
+    el.addEventListener("click", act);
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " " || e.keyCode === 13 || e.keyCode === 32) act(e);
+    });
+  });
+
+  /* ---------------- 복사 ---------------- */
+  function copyText(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+  }
+
+  var copyBtn = document.getElementById("copyBtn");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var text = document.getElementById("phrase").textContent;
+      copyText(text, function (ok) {
+        if (ok) {
+          copyBtn.classList.add("done");
+          copyBtn.textContent = "복사됨 ✓";
+          toast("필수 문구를 복사했어요");
+          setTimeout(function () {
+            copyBtn.classList.remove("done");
+            copyBtn.textContent = "문구 복사";
+          }, 2000);
+        } else {
+          var range = document.createRange();
+          range.selectNodeContents(document.getElementById("phrase"));
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          toast("문구가 선택됐어요. 길게 눌러 복사해 주세요");
+        }
+      });
+    });
+  }
+
+  /* ---------------- 탭 ---------------- */
+  var TABS = ["thread", "blog", "ideas"];
+  function activateTab(name) {
+    if (TABS.indexOf(name) < 0) name = "thread";
+    TABS.forEach(function (t) {
+      var btn = document.getElementById("tab-" + t);
+      var panel = document.getElementById("panel-" + t);
+      var on = t === name;
+      if (btn) btn.setAttribute("aria-selected", on ? "true" : "false");
+      if (panel) panel.hidden = !on;
+    });
+    set(LS.tab, name);
+    currentTab = name;
+  }
+  var currentTab = "thread";
+
+  TABS.forEach(function (t) {
+    var btn = document.getElementById("tab-" + t);
+    if (!btn) return;
+    btn.addEventListener("click", function () { activateTab(t); });
+  });
+
+  /* ---------------- 초안 저장 ---------------- */
+  var areas = {
+    thread: document.getElementById("ta-thread"),
+    blog: document.getElementById("ta-blog"),
+    ideas: document.getElementById("ta-ideas")
+  };
+  var savedTag = document.getElementById("savedTag");
+  var saveTimers = {};
+
+  function stampSaved() {
+    if (!savedTag) return;
+    var d = new Date();
+    savedTag.textContent = "저장됨 " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+
+  Object.keys(areas).forEach(function (k) {
+    var el = areas[k];
+    if (!el) return;
+    var val = get(LS[k], "");
+    if (typeof val === "string" && val) el.value = val;
+    el.addEventListener("input", function () {
+      if (saveTimers[k]) clearTimeout(saveTimers[k]);
+      saveTimers[k] = setTimeout(function () {
+        var ok = set(LS[k], el.value);
+        savedTag.textContent = ok ? "저장 중…" : "저장 안 됨";
+        if (ok) stampSaved();
+      }, 350);
+    });
+  });
+
+  /* ---------------- 템플릿 ---------------- */
+  var TEMPLATES = {
+    thread: [
+      "코스피가 5,100까지 올라왔습니다 📈",
+      "",
+      "• 외국인 1.5조 순매수, 증안펀드 확대 결정",
+      "• 환율은 1,320원대로 내려 7거래일 만에 최저",
+      "• 한은은 기준금리를 3.25%로 올렸고요",
+      "",
+      "숫자만 보면 좋아 보이는데, 12월 9일 FOMC가 남아 있습니다.",
+      "제가 오늘 확인한 것들 정리해 봤어요 👇",
+      "",
+      "→ (링크)",
+      "",
+      PHRASE
+    ].join("\n"),
+    blog: [
+      "제목: 코스피 5,100 돌파, 지금 봐야 할 숫자 3가지",
+      "",
+      "[도입]",
+      "11월 마지막 거래일, 증시가 하루 만에 4% 넘게 뛰었습니다.",
+      "기사만 보면 다 좋아 보이는데 저는 세 가지가 먼저 눈에 들어왔어요.",
+      "",
+      "[1] 무슨 일이 있었나",
+      "금융위의 증안펀드 확대 결정과 외국인 순매수.",
+      "",
+      "[2] 숫자로 보기",
+      "코스피 5,151.48(+4.80%, 장중) / 원·달러 1,324.80원 / 기준금리 3.25%",
+      "",
+      "[3] 그래서 나에게 무슨 일이",
+      "환율이 내려가면 직구·여행 환전이 조금 유리해집니다.",
+      "",
+      "[마무리]",
+      "투자 판단은 각자의 몫이지만, 숫자는 직접 확인하는 게 좋습니다.",
+      "",
+      PHRASE
+    ].join("\n"),
+    ideas: [
+      "# 경제: 코스피 5,100 돌파를 30대 직장인 시각으로 풀기",
+      "# 경제: 환율 1,320원대, 직구 타이밍인가",
+      "# 리뷰: 건강검진 폐기능 검사 새로 생긴 것 후기",
+      "# 일상: 연말정산 미리보기 10분 만에 끝내는 순서",
+      ""
+    ].join("\n")
+  };
+
+  $$("[data-template]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var t = btn.getAttribute("data-template");
+      var ta = areas[t];
+      if (!ta) return;
+      ta.value = TEMPLATES[t] || "";
+      set(LS[t], ta.value);
+      stampSaved();
+      toast("템플릿을 넣었어요");
+    });
+  });
+
+  $$("[data-phrase]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var t = btn.getAttribute("data-phrase");
+      var ta = areas[t];
+      if (!ta) return;
+      ta.value = ta.value.replace(/\s+$/, "");
+      ta.value = (ta.value ? ta.value + "\n\n" : "") + PHRASE;
+      set(LS[t], ta.value);
+      stampSaved();
+      toast("파트너스 문구를 넣었어요");
+    });
+  });
+
+  $$("[data-clear]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var t = btn.getAttribute("data-clear");
+      var ta = areas[t];
+      if (!ta) return;
+      ta.value = "";
+      set(LS[t], "");
+      stampSaved();
+      toast("비웠어요");
+    });
+  });
+
+  var insertBtn = document.getElementById("insertBtn");
+  if (insertBtn) {
+    insertBtn.addEventListener("click", function () {
+      var ta = areas[currentTab];
+      if (!ta) return;
+      ta.value = ta.value.replace(/\s+$/, "");
+      ta.value = (ta.value ? ta.value + "\n\n" : "") + PHRASE;
+      set(LS[currentTab], ta.value);
+      stampSaved();
+      toast(currentTab === "ideas" ? "메모에 넣었어요" : "초안 끝에 문구를 넣었어요");
+    });
+  }
+
+  /* ---------------- 금지 문구 체크 ---------------- */
+  var checks = get(LS.check, {});
+  var checkCount = document.getElementById("checkCount");
+  function renderChecks() {
+    var n = 0, total = 0;
+    $$("#checklist input").forEach(function (el) {
+      total++;
+      if (el.checked) n++;
+    });
+    if (checkCount) checkCount.textContent = n + " / " + total + " 확인";
+  }
+  $$("#checklist input").forEach(function (el) {
+    var key = el.getAttribute("data-key");
+    el.checked = !!checks[key];
+    el.addEventListener("change", function () {
+      checks[key] = el.checked;
+      set(LS.check, checks);
+      renderChecks();
+    });
+  });
+  renderChecks();
+
+  /* ---------------- 할 일 ---------------- */
+  var DEFAULT_TODOS = [
+    { id: "s1", text: "근로·자녀장려금 기한 후 신청 접수", due: "2026-11-30", done: false },
+    { id: "s2", text: "연말정산 미리보기에서 예상 환급액 확인", due: "2026-12-18", done: false },
+    { id: "s3", text: "건강검진 기관 예약하고 수검", due: "2026-12-31", done: false }
+  ];
+  var storedTodos = get(LS.todo, null);
+  var todos = (storedTodos && typeof storedTodos.length === "number") ? storedTodos : DEFAULT_TODOS.slice();
+
+  var listEl = document.getElementById("todoList");
+  var todoCount = document.getElementById("todoCount");
+  var todoBar = document.getElementById("todoBar");
+
+  function renderTodos() {
+    listEl.textContent = "";
+    if (!todos.length) {
+      var em = document.createElement("li");
+      em.className = "empty";
+      em.textContent = "할 일이 없습니다. 아래에 추가해 보세요.";
+      listEl.appendChild(em);
+    }
+    todos.forEach(function (item) {
+      var li = document.createElement("li");
+      li.className = "todo" + (item.done ? " done" : "");
+
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = !!item.done;
+      cb.setAttribute("aria-label", item.text + " 완료 표시");
+      cb.addEventListener("change", function () {
+        item.done = cb.checked;
+        set(LS.todo, todos);
+        renderTodos();
+      });
+
+      var label = document.createElement("label");
+      label.className = "todo-label";
+      label.textContent = item.text;
+      if (item.due) {
+        var sp = document.createElement("span");
+        sp.className = "due" + (dayDiff(item.due) === 0 ? " now" : "");
+        sp.textContent = ddayText(item.due);
+        label.appendChild(sp);
+      }
+      label.addEventListener("click", function () {
+        cb.checked = !cb.checked;
+        item.done = cb.checked;
+        set(LS.todo, todos);
+        renderTodos();
+      });
+
+      var del = document.createElement("button");
+      del.type = "button";
+      del.className = "del";
+      del.textContent = "×";
+      del.setAttribute("aria-label", item.text + " 삭제");
+      del.addEventListener("click", function () {
+        todos = todos.filter(function (t) { return t.id !== item.id; });
+        set(LS.todo, todos);
+        renderTodos();
+        toast("할 일을 지웠어요");
+      });
+
+      li.appendChild(cb);
+      li.appendChild(label);
+      li.appendChild(del);
+      listEl.appendChild(li);
+    });
+
+    var done = todos.filter(function (t) { return t.done; }).length;
+    if (todoCount) todoCount.textContent = done + " / " + todos.length + " 완료";
+    if (todoBar) todoBar.style.width = (todos.length ? Math.round(done / todos.length * 100) : 0) + "%";
+  }
+
+  var addForm = document.getElementById("addForm");
+  var addInput = document.getElementById("addInput");
+  if (addForm) {
+    addForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var text = (addInput.value || "").replace(/\s+/g, " ").trim();
+      if (!text) { toast("할 일을 적어 주세요"); addInput.focus(); return; }
+      todos.push({ id: "u" + Date.now(), text: text, due: null, done: false });
+      set(LS.todo, todos);
+      addInput.value = "";
+      renderTodos();
+      toast("할 일을 추가했어요");
+    });
+  }
+
+  /* ---------------- 시작 ---------------- */
+  renderClock();
+  setInterval(renderClock, 20000);
+  renderDdays();
+  renderTodos();
+  activateTab(get(LS.tab, "thread"));
+
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) { renderClock(); renderDdays(); }
+  });
+})();
+</script>
+</body>
+</html>
