@@ -106,12 +106,12 @@ h3{font-size:15.5px; font-weight:700}
   display:flex; flex-direction:column; gap:8px;
 }
 .econ-head{display:flex; align-items:center; justify-content:space-between; gap:8px}
-.tag{font-size:11px; font-weight:700; letter-spacing:.01em; padding:3px 8px; border-radius:7px; border:1px solid}
+.tag{font-size:11px; font-weight:700; letter-spacing:.01em; padding:3px 8px; border-radius:7px; border:1px solid; flex:0 0 auto; white-space:nowrap}
 .t-warm{color:var(--warm); background:var(--warm-soft); border-color:var(--warm-line)}
 .t-green{color:var(--green-ink); background:var(--green-soft); border-color:var(--green-line)}
 .t-blue{color:var(--blue); background:var(--blue-soft); border-color:var(--blue-line)}
 .t-gold{color:var(--gold); background:var(--gold-soft); border-color:#EFE0B9}
-.when{font-size:11px; color:var(--ink3); font-variant-numeric:tabular-nums}
+.when{font-size:11px; color:var(--ink3); font-variant-numeric:tabular-nums; text-align:right; line-height:1.4}
 .econ-card h3{font-size:14.5px; line-height:1.45}
 .fig{display:flex; align-items:baseline; gap:7px; flex-wrap:wrap; margin-top:-2px}
 .fig b{font-size:23px; letter-spacing:-0.03em; font-variant-numeric:tabular-nums}
@@ -294,7 +294,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
   <section class="card hero" id="office">
     <div class="lead">
       <h1>오늘의 비서실</h1>
-      <span class="sub" style="margin:0">2026.12.03 (목)</span>
+      <span class="sub" style="margin:0">2026.12.04 (금)</span>
     </div>
     <p class="sub">그림 속 물건을 눌러 보세요. 모니터는 경제 이슈, 책상 위 노트는 블로그·파트너스, 벽걸이 달력은 마감 일정으로 데려갑니다.</p>
 
@@ -438,7 +438,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       <ellipse cx="237.8" cy="254.9" rx="6.2" ry="4.4" fill="none" stroke="#D6574A" stroke-width="1.8"/>
       <ellipse cx="244" cy="213.5" rx="3.4" ry="3.4" fill="#C9524A"/>
       </g>
-      <g class="hotspot" role="button" tabindex="0" data-target="office" data-hint="벽시계 · 오늘은 12월의 셋째 날" aria-label="벽시계">
+      <g class="hotspot" role="button" tabindex="0" data-target="office" data-hint="벽시계 · 12월 4일 금요일" aria-label="벽시계">
       <title>벽시계</title>
       <ellipse cx="327.4" cy="169" rx="20" ry="20" fill="#000000" opacity="0.06"/>
       <ellipse cx="326.4" cy="168" rx="20" ry="19" fill="#FFFDF6" stroke="#D8C9AE" stroke-width="1.4"/>
@@ -748,9 +748,9 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
     <div class="sec-head">
       <div>
         <h2><span class="dot"></span>오늘의 경제 이슈</h2>
-        <p class="sub">2026년 12월 3일(목) 오전 기준 · 12/2 마감 확정치와 오늘 아침 시세</p>
+        <p class="sub">2026년 12월 4일(금) 오전 7:39 기준 · 12/3 마감 확정치와 오늘 아침 시세</p>
       </div>
-      <span class="pill-note">출처 12.02~12.03</span>
+      <span class="pill-note">출처 12.03~12.04</span>
     </div>
 
     <div class="econ">
@@ -758,82 +758,85 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       <article class="econ-card">
         <div class="econ-head">
           <span class="tag t-warm">증시 · 국내</span>
-          <span class="when">12/2 15:30 · 확정 종가</span>
+          <span class="when">12/3 15:30 · 확정 종가</span>
         </div>
-        <h3>코스피 5,348.86 — 5거래일 연속 상승, 14거래일 만에 5,300선 회복</h3>
-        <div class="fig"><b>5,348.86</b><span class="delta up">+64.28 (+1.22%)</span></div>
+        <h3>코스피 5,518.27 — 6거래일 연속 상승, 한 달 만에 5,500선 탈환</h3>
+        <div class="fig"><b>5,518.27</b><span class="delta up">+169.41 (+3.17%)</span></div>
         <ul>
-          <li>코스피가 <b>5,348.86</b>으로 마감해 <b>5거래일 연속 상승</b>(11/26부터 닷새간 <b>+13.9%</b>). 장중 <b>5,461.10</b>(+3.34%)까지 올랐다가 오후 차익실현으로 상승폭을 반납했습니다. 코스닥은 <b>732.20</b>(+0.07%) 강보합 — 장중 749.84(+2.48%)까지 갔다가 되돌렸습니다.</li>
-          <li>유가증권시장에서 외국인 <b>9,540억원 순매수</b>(4거래일 연속), 기관 9,943억·개인 8,448억은 순매도. 삼성전자 +0.78%, SK하이닉스 +2.06%, 삼성전기 +5.21%로 대형 반도체가 지수를 끌었습니다. 거래대금은 유가증권 17조5,133억·코스닥 6조788억.</li>
-          <li>배경은 AI 투자심리 회복과 증안펀드 가동 기대, 여기에 <b>전력망 인허가 개혁법의 미 하원 통과</b>로 전력·전선 테마(대원전선 상한가)까지 뛴 하루였습니다. 다만 간밤 나스닥은 −0.45%로 돌아섰고 5거래일 급등 부담도 있어, 오늘 9시 개장 초반 외국인 매수 지속 여부가 관전 포인트입니다.</li>
+          <li>코스피가 <b>5,518.27</b>(+169.41p, +3.17%)로 마감해 <b>6거래일 연속 상승</b>. 종가 기준 5,500선 위는 11/4(5,683.80) 이후 약 한 달 만이고, 장중 <b>5,548.02</b>(+3.72%)까지 올랐습니다. 코스닥도 <b>756.13</b>(+23.93p, +3.27%)으로 2거래일 연속 올라 750선을 10/29 이후 처음 회복했습니다.</li>
+          <li>유가증권시장에서 외국인 <b>7,470억원 순매수</b>(5거래일 연속), 기관 7,320억원 순매수(3거래일 매도 행진 끝), 개인은 <b>2조4,040억원 순매도</b>(6거래일 연속). 삼성전자 +2.81%(20만1,000원, 11/13 이후 '20만전자'), SK하이닉스 +3.56%(133만7,000원, '130만닉스'), 삼성전기 +6.53%로 대형 반도체가 다시 축이 됐습니다. 업종은 기계/장비 +7.02%, 건설 +6.31%, 금속 +4.73%.</li>
+          <li>미국 하원의 <b>'경제적 부담 완화·일자리법'(BAAJA)</b> 통과로 에너지 인프라 인허가 간소화 기대가 커지며 전력기기가 급등했습니다 — HD현대일렉트릭 +20.08%, 대한전선 +17.28%, LS일렉트릭 +13.38%. 내년 국방비 +7.3% 소식에 방산도 올랐고 자본시장 대전환위원회도 출범했습니다. 다만 장 후반 AI 보안 우려와 비트코인 급락에 상승폭을 일부 반납했고, 오늘 09:00 개장 전 엔비디아 청문회 결과와 외국인 매수 지속 여부가 관전 포인트입니다.</li>
         </ul>
         <div class="src"><span>출처</span>
-          <a href="https://www.ajunews.com/view/20261202162621976" target="_blank" rel="noopener">아주경제 12.02 16:34</a>·
-          <a href="https://mincheol.im/20080/kospi-kosdaq-close-20261202" target="_blank" rel="noopener">Portrait 17:59</a>·
-          <a href="https://www.ksdaily.co.kr/news/articleView.html?idxno=111713" target="_blank" rel="noopener">한국증권 12.02</a>
+          <a href="https://www.yna.co.kr/view/AKR20261203156000008" target="_blank" rel="noopener">연합뉴스 12.03 16:20</a>·
+          <a href="https://www.ajunews.com/view/20261203154707345" target="_blank" rel="noopener">아주경제 12.03 15:54</a>·
+          <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=282853" target="_blank" rel="noopener">비즈니스코리아 12.03 16:36</a>·
+          <a href="https://www.chosun.com/economy/money/2026/12/04/5RERSGVFPREHTKOHIDMNIY5R4M/" target="_blank" rel="noopener">조선일보 12.04 00:35(전력주)</a>
         </div>
       </article>
 
       <article class="econ-card">
         <div class="econ-head">
           <span class="tag t-blue">환율</span>
-          <span class="when">12/2 15:30 마감 · 12/3 07:39 고시</span>
+          <span class="when">12/3 15:30 종가 · 12/4 07:39 고시</span>
         </div>
-        <h3>1,326.2원 보합 — 원/엔은 100엔당 824원, 19년 만의 최저</h3>
-        <div class="fig"><b>1,326.20원</b><span class="delta up">+0.10원</span></div>
+        <h3>1,321.3원 — 2년 2개월 만 최저, 달러는 21개월 만 최고</h3>
+        <div class="fig"><b>1,321.30원</b><span class="delta up">−4.90원</span></div>
         <ul>
-          <li>12/2 서울외환시장 주간거래 종가 <b>1,326.2원</b>(전일 1,326.1원 대비 0.1원↑). 장중 달러 강세로 1,329.1원까지 올랐다가 외국인 주식 순매수에 밀려 보합으로 마감했습니다.</li>
-          <li>12/2 고시 매매기준율은 <b>1,324.70원</b>(−9.00원), 100엔 823.82원·유로 1,438.69원. 오늘(12/3) 07:39 KB국민은행 고시는 <b>1,326.70원</b>, 역외 호가는 <b>1,325.98원</b>입니다.</li>
-          <li>달러인덱스가 <b>104.711</b>까지 오르며 강달러가 이어지자 원/엔 재정환율이 100엔당 <b>824.49원</b>(12/2 15:30)으로 <b>2007년 12월 이후 최저</b>를 찍었습니다. 엔/달러가 160엔대 후반까지 밀린 영향 — 일본 여행·직구를 앞두고 있으면 이번 주가 환전 타이밍을 볼 자리입니다.</li>
+          <li>12/3 서울외환시장 원/달러 주간거래 종가는 <b>1,321.3원</b>(전일 1,326.2원보다 4.9원↓). 2024년 10월 2일(1,319.3원) 이후 가장 낮은 수준으로 연중 최저를 새로 썼고, 장중 1,318.5원까지 내려 1,320원 아래로 내려온 것도 2024년 10월 2일 이후 처음입니다.</li>
+          <li>원인은 수급입니다. 11월 수출이 <b>1,216억달러</b>로 2개월 만에 최대를 다시 쓴 가운데 반도체 수출업체 네고(달러 매도)가 이어졌고, 외국인 주식 순매수(5거래일간 7조원 안팎)도 원화 수요를 키웠습니다. 12/4 07:39 외환은행 고시는 <b>1,321.00원</b>, 100엔 <b>822.11원</b>입니다.</li>
+          <li>다만 글로벌 달러는 강합니다. 달러인덱스 <b>105.03</b>(장중 105.10, 2025년 3월 5일 이후 21개월 만 최고), 달러/엔 160.73엔. 원/엔 재정환율은 12/3 15:30 <b>820.53원</b>(−4.84원), 장중 819.92원으로 <b>19년 만 최저</b>입니다. 일본 여행·직구 환전은 820원 초반이 지지선인지 보며 나눠 하는 편이 낫겠습니다.</li>
         </ul>
         <div class="src"><span>출처</span>
-          <a href="https://www.thekorean.today/62683" target="_blank" rel="noopener">코리안투데이 12.03 07:00</a>·
-          <a href="https://fxticker.kr/item/USDKRW" target="_blank" rel="noopener">FX티커 12.03 07:39</a>·
-          <a href="https://www.fnnews.com/news/202612020943034327" target="_blank" rel="noopener">파이낸셜뉴스 12.02</a>
+          <a href="https://www.yna.co.kr/view/AKR20261203150700002" target="_blank" rel="noopener">연합뉴스 12.03 15:53</a>·
+          <a href="https://www.fnnews.com/news/202612031645563756" target="_blank" rel="noopener">뉴스1 12.03 16:45</a>·
+          <a href="https://www.wowtv.co.kr/Finance/Market/ExchangeDetail?MenuSeq=79078" target="_blank" rel="noopener">한국경제TV 12.04 07:39</a>·
+          <a href="https://ir.newspim.com/news/view/20261204000030" target="_blank" rel="noopener">뉴스핌 12.04 07:29</a>
         </div>
       </article>
 
       <article class="econ-card">
         <div class="econ-head">
           <span class="tag t-green">금리 · 채권</span>
-          <span class="when">12/2 16:00 채권 마감 · 12/2 08:00 물가</span>
+          <span class="when">12/3 16:00 채권 마감 · 미 10년물 12/3(현지)</span>
         </div>
-        <h3>국고 3년 3.739% — 물가 둔화에도 미 금리·유가가 밀어올렸다</h3>
-        <div class="fig"><b>3.739%</b><span class="delta up">+4.6bp (국고 3년)</span></div>
+        <h3>국고 3년 3.766% — 나흘째 상승, 미 10년물은 5.08%</h3>
+        <div class="fig"><b>3.766%</b><span class="delta up">+2.7bp (국고 3년)</span></div>
         <ul>
-          <li>국고 3년 <b>3.739%</b>(+4.6bp), 10년 <b>3.930%</b>(+7.0bp), 5년 3.806%(+7.0bp), 30년 4.015%(+12.0bp, 6개월 만 최대폭). 회사채 AA- 4.403%(+4.9bp), CD 91일 3.420%(+2.0bp).</li>
-          <li>같은 날 <b>11월 소비자물가는 +2.7%</b>(10월 2.8%보다 0.1%p↓, 3개월 연속 2%대, 근원 2.9%)로 눌렸는데도 금리는 올랐습니다. 간밤 미 10년물 5.06%와 국제유가 상승이 더 센 재료였고, 외국인이 3년 국채선물을 <b>1만2,957계약 순매도</b>(두 달여 만의 대규모)하며 약세를 키웠습니다.</li>
-          <li>한은 기준금리는 11/26 3.00%→<b>3.25%</b>로 인상된 상태. 다만 12/2 밤 국회가 <b>2027년 예산안(825조)</b>을 통과시키며 내년 국고채 순증 발행을 <b>17.5조원 줄이기로</b> 해, 다음 주 금리에는 반대 방향 재료입니다.</li>
+          <li>국고 3년 <b>3.766%</b>(+2.7bp), 10년 <b>3.956%</b>(+2.6bp), 5년 3.838%(+3.2bp), 2년 3.782%(+2.8bp), 20년 4.108%(+6.0bp), 30년 4.073%(+5.8bp). 회사채 AA- 4.431%(+2.8bp), CD 91일물 3.410%(−1.0bp). 외국인 국채선물 매도와 간밤 미 금리 상승이 재료였습니다.</li>
+          <li>간밤 미 10년물은 <b>5.080%</b>(+0.4bp), 2년 4.864%(−0.2bp), 30년 5.419%(−0.6bp)로 보합권. 신규 실업수당 18.1만건(1969년 5월 이후 최저), 11월 ISM 서비스업 55.8(예상 54.5)로 경기가 견조하다는 신호가 나왔지만 국제유가 하락이 상승폭을 눌렀습니다.</li>
+          <li>한국은행 기준금리는 11/26 3.00%→<b>3.25%</b>로 인상된 상태(금통위원 5명 찬성, 2명 동결 의견)이고 <b>올해 금통위는 11/26로 종료</b>됐습니다. 12/2 통과된 2027년 예산안(825조원)으로 내년 국고채 순증 발행이 17.5조원 줄어드는 것은 중기적으로 금리를 눌러 줄 재료입니다.</li>
         </ul>
         <div class="src"><span>출처</span>
-          <a href="https://www.yna.co.kr/view/AKR20261202156651008" target="_blank" rel="noopener">연합뉴스 12.02 16:48</a>·
-          <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4447720" target="_blank" rel="noopener">연합인포맥스 18:34</a>·
-          <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791883" target="_blank" rel="noopener">11월 소비자물가 12.02</a>
+          <a href="https://www.yna.co.kr/view/AKR20261203165000008" target="_blank" rel="noopener">연합뉴스 12.03 16:40</a>·
+          <a href="https://ir.newspim.com/news/view/20261204000030" target="_blank" rel="noopener">뉴스핌 12.04 07:29</a>·
+          <a href="https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeqNo=&amp;menuNo=200643" target="_blank" rel="noopener">한국은행 기준금리</a>
         </div>
       </article>
 
       <article class="econ-card">
         <div class="econ-head">
           <span class="tag t-gold">글로벌</span>
-          <span class="when">12/2(현지) 마감 · 12/3 06:00 KST</span>
+          <span class="when">12/3(현지) 마감 · 12/4 06:00 KST</span>
         </div>
-        <h3>뉴욕 혼조 — 다우만 7일째 상승, 엔비디아는 −3%</h3>
-        <div class="fig"><b>51,257.32</b><span class="delta up">다우 +0.63%</span></div>
+        <h3>뉴욕 혼조 — 다우 7일 상승 멈추고 반도체는 +3.9%</h3>
+        <div class="fig"><b>51,156.87</b><span class="delta up">다우 −0.20%</span></div>
         <ul>
-          <li>다우 <b>51,257.32</b>(+0.63%)로 <b>7거래일 연속 상승</b>(지난해 5월 이후 최장). S&amp;P500은 <b>7,401.26</b>(−0.04%), 나스닥은 <b>24,689.01</b>(−0.45%)로 4거래일 만에 반락했습니다. 엔비디아 <b>−3.00%</b> — 젠슨 황 CEO가 하원 비공개 증언에서 반도체 일부의 중국 우회 반출을 인정했다는 소식에 인텔(−3.26%)·퀄컴(−2.38%)까지 밀렸습니다.</li>
-          <li>11월 ADP 민간고용은 <b>+7.6만 명</b>(예상 8.0만, 10월 6.7만으로 하향). 미 10년물은 <b>5.066%</b>로 5% 위에 머물렀고 WTI는 <b>86.99달러</b>(+0.67%)·브렌트 95.33달러(+0.57%). 금리가 성장주를 누르고, 돈은 금융·헬스케어로 옮겨간 하루였습니다.</li>
-          <li>CME 페드워치(12/3 06:00): 12월 FOMC는 <b>인하·동결 0%</b>, 25bp 인상 <b>91.5%</b>·50bp <b>8.5%</b>. 남은 건 <b>12/4 22:30 미 11월 고용보고서</b>(예상 +8.6만~9만, 실업률 4.1%) — 그 전에 오늘 밤 22:30 주간 신규 실업수당, 내일 00:00 ISM 서비스업 PMI가 먼저 나옵니다.</li>
+          <li>다우 <b>51,156.87</b>(−100.45p, −0.20%)로 <b>7거래일 연속 상승을 마감</b>. S&amp;P500 <b>7,405.98</b>(+0.06%), 나스닥 <b>24,773.02</b>(+0.34%). 필라델피아 반도체지수는 <b>10,002.29</b>(+3.90%)로 뛰었고 마이크론 +6%·AMD +7%·인텔 +4%·크라우드스트라이크 +13.5%·팔로알토 +14.2%가 올랐습니다. 엔비디아는 상원 은행위 청문회를 앞두고 −0.8%.</li>
+          <li>11월 ISM 서비스업 PMI <b>55.8</b>(예상 54.5), 주간 신규 실업수당 <b>18.1만건</b>(1969년 5월 이후 최저)로 미국 경기는 견조했습니다. 반면 AI 보안 우려로 비트코인이 <b>−12.4%</b>(51,809달러)까지 밀리며 위험자산에서 달러로 자금이 옮겨갔고, 달러인덱스는 105.03으로 21개월 만 최고를 찍었습니다.</li>
+          <li>CME 페드워치(12/4 06:07)는 12월 <b>25bp 인상 91.9%·50bp 8.1%</b>, 내년 1월까지 50bp 누적 72.6%입니다. 오늘 밤 <b>22:30 미 11월 고용보고서</b>(예상 +8.6만~9만, 실업률 4.1%, 시간당 임금 +0.3%)가 나오는데, 예상을 크게 웃돌면 50bp 인상 베팅이 살아나며 금리와 달러가 함께 뛸 수 있습니다.</li>
         </ul>
         <div class="src"><span>출처</span>
-          <a href="https://www.ajunews.com/view/20261203070807007" target="_blank" rel="noopener">아주경제 12.03 07:14</a>·
-          <a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e" target="_blank" rel="noopener">AP 12.02</a>·
-          <a href="https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html" target="_blank" rel="noopener">CNBC ADP 12.02</a>·
-          <a href="https://www.fx678.com/C/20261203/202612030606242068.html" target="_blank" rel="noopener">CME 페드워치 12.03 06:06</a>
+          <a href="https://www.etoday.co.kr/news/view/2656717" target="_blank" rel="noopener">이투데이 12.04 06:10</a>·
+          <a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC 12.03</a>·
+          <a href="https://ir.newspim.com/news/view/20261204000030" target="_blank" rel="noopener">뉴스핌 12.04 07:29</a>·
+          <a href="https://www.nbd.com.cn/articles/2026-12-04/4667682.html" target="_blank" rel="noopener">CME 페드워치 12.04 06:07</a>
         </div>
       </article>
 
     </div>
-    <p class="foot">수치는 인용 기사·공시에 적힌 값 그대로이며, 국내 증시·채권은 12/2 확정치, 환율은 12/2 15:30 종가와 12/3 07:39 은행 고시입니다. 11월 소비자물가는 12/2 08:00 발표치(+2.7%)입니다. 외국인 순매수는 집계처에 따라 9,540억~9,662억으로 조금씩 다릅니다. 투자 권유가 아닙니다.</p>
+
+    <p class="foot">수치는 인용 기사·공시에 적힌 값 그대로입니다. 국내 증시·채권과 원/달러 종가는 12/3 확정치, 환율 고시는 12/4 07:39 은행 고시, 미 지수·금리는 12/3(현지) 마감입니다. 같은 날 외국인 순매수는 집계처에 따라 7,224억~1조1,501억원으로 차이가 커 연합뉴스·아주경제 집계를 썼습니다. 투자 권유가 아닙니다.</p>
   </section>
 
   <!-- ============ 3. 블로그 · 쿠팡파트너스 ============ -->
@@ -914,16 +917,16 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
         <h2><span class="dot" style="background:var(--blue)"></span>연말 주요 일정</h2>
         <p class="sub">연말에 끝나는 마감과, 이번 달 시장을 흔드는 지표를 함께 모았습니다.</p>
       </div>
-      <span class="pill-note" id="todayPill">2026.12.03</span>
+      <span class="pill-note" id="todayPill">2026.12.04</span>
     </div>
 
     <div class="timeline">
       <article class="sched">
         <div class="date-badge"><div class="m">12월</div><div class="d">4</div></div>
         <div class="sched-body">
-          <div class="sched-title">미국 11월 고용보고서 <span class="dday soon" data-due="2026-12-04">D-1</span></div>
-          <div class="sched-meta">12/4(금) 22:30 KST · 미국 노동통계국(BLS)</div>
-          <div class="sched-note">FOMC 전 마지막 고용 지표입니다. 시장 예상은 비농업 <b>+8.6만~9만 명</b>, 실업률 4.1%(10월 +16만5천). 그 전에 12/2 ADP가 +7.6만으로 완만했던 만큼, 지표가 세게 나오면 금리와 달러가 같이 뛰어 원·달러와 국고 3년이 흔들리는 날입니다. 오늘 밤 22:30 주간 실업수당, 내일 00:00 ISM 서비스업 PMI가 예고편입니다.</div>
+          <div class="sched-title">미국 11월 고용보고서 <span class="dday now" data-due="2026-12-04">오늘</span></div>
+          <div class="sched-meta">오늘 22:30 KST (8:30 ET) · 미국 노동통계국(BLS)</div>
+          <div class="sched-note"><b>FOMC 전 마지막 고용 지표이자 오늘의 본경기</b>입니다. 시장 예상은 비농업 <b>+8.6만~9만 명</b>(다우존스 8.6만·로이터 9만), 실업률 4.1%, 시간당 임금 <b>+0.3%</b>(전년비 3.0%). 예고편은 이미 나왔습니다 — 12/2 ADP +7.6만(예상 8.0만), 주간 신규 실업수당 18.1만건(1969년 5월 이후 최저), 11월 ISM 서비스업 55.8. 지표가 세게 나오면 50bp 인상 베팅(현재 8.1%)이 살아나며 미 10년물 5.08%·달러인덱스 105·원/달러가 함께 흔들리는 날입니다.</div>
           <div class="sched-meta"><a href="https://www.bls.gov/schedule/2026/12_sched.htm" target="_blank" rel="noopener">BLS 발표 일정</a> · <a href="https://macroticker.kr/calendar?v=month" target="_blank" rel="noopener">매크로티커 12월 일정</a></div>
         </div>
       </article>
@@ -931,9 +934,9 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       <article class="sched">
         <div class="date-badge"><div class="m">12월</div><div class="d">10</div></div>
         <div class="sched-body">
-          <div class="sched-title">FOMC 금리 결정 · 미 CPI · 선물옵션 동시만기 <span class="dday soon" data-due="2026-12-10">D-7</span></div>
-          <div class="sched-meta">FOMC 12/8~9 회의 → 결과 12/10 04:00 KST · 미 11월 CPI 22:30 · 국내 동시만기(네 마녀의 날)</div>
-          <div class="sched-note">CME 페드워치(12/3 06:00) 기준 인하·동결은 0%, <b>25bp 인상 91.5%·50bp 8.5%</b>입니다. 점도표까지 나오는 회차라 내년 금리 경로가 다시 그려지고, 같은 날 물가와 만기까지 겹쳐 변동성이 큰 하루입니다.</div>
+          <div class="sched-title">FOMC 금리 결정 · 미 CPI · 선물옵션 동시만기 <span class="dday soon" data-due="2026-12-10">D-6</span></div>
+          <div class="sched-meta">FOMC 12/8~9 회의 → 결과 12/10 04:00 KST · 미 11월 CPI 12/10 22:30 · 국내 동시만기(네 마녀의 날)</div>
+          <div class="sched-note">CME 페드워치(12/4 06:07) 기준 인하·동결은 0%, <b>25bp 인상 91.9%·50bp 8.1%</b>(로이터 인용은 95.5%·4.5%)입니다. 현재 미 기준금리는 3.75~4.00%, 인상하면 4.00~4.25%가 됩니다. 점도표까지 나오는 회차라 내년 금리 경로가 다시 그려지고, 같은 날 물가(BLS 확인)와 만기까지 겹쳐 변동성이 큰 하루입니다.</div>
           <div class="sched-meta"><a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener">연준 FOMC 일정</a></div>
         </div>
       </article>
@@ -941,7 +944,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       <article class="sched">
         <div class="date-badge"><div class="m">12월</div><div class="d">18</div></div>
         <div class="sched-body">
-          <div class="sched-title">2026년 귀속 연말정산 미리보기 종료 <span class="dday soon" data-due="2026-12-18">D-15</span></div>
+          <div class="sched-title">2026년 귀속 연말정산 미리보기 종료 <span class="dday soon" data-due="2026-12-18">D-14</span></div>
           <div class="sched-meta">홈택스 · 운영 10.28 ~ 12.18</div>
           <div class="sched-note">1~9월 카드 사용액과 예상 세액을 확인하는 마지막 날입니다. 12월 지출은 연말까지 반영되니 18일 이후에도 조정할 수 있습니다.</div>
           <div class="sched-meta"><a href="https://www.korea.kr/news/cardnewsView.do?newsId=148974171" target="_blank" rel="noopener">국세청 안내 보기</a></div>
@@ -951,7 +954,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       <article class="sched">
         <div class="date-badge"><div class="m">12월</div><div class="d">31</div></div>
         <div class="sched-body">
-          <div class="sched-title">국가건강검진 · 건강보험 스케일링 마감 <span class="dday later" data-due="2026-12-31">D-28</span></div>
+          <div class="sched-title">국가건강검진 · 건강보험 스케일링 마감 <span class="dday later" data-due="2026-12-31">D-27</span></div>
           <div class="sched-meta">국민건강보험공단 · 검진은 1988년생(짝수년도 출생자) 대상 · 스케일링은 만 19세 이상 연 1회</div>
           <div class="sched-note">둘 다 연말에 끝나고 다음 해로 넘어가지 않습니다. 검진은 올해부터 폐기능 검사가 추가돼 장비 보유 여부를 먼저 확인하고, 스케일링은 12월에 예약만 하고 1월에 받으면 내년 횟수가 됩니다. 12/30(수)이 올해 마지막 거래일이고 12/31(목)은 휴장입니다.</div>
           <div class="sched-meta"><a href="https://www.nhis.or.kr/nhis/healthin/retrieveExmdAdminSearch.do" target="_blank" rel="noopener">검진기관 찾기</a> · <a href="https://np.newspim.com/news/view/20261122000114" target="_blank" rel="noopener">스케일링 안내</a></div>
@@ -959,7 +962,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
       </article>
     </div>
 
-    <p class="foot">12/2(수) 밤 국회 본회의에서 <b>2027년 예산안(825조원)</b>이 가결됐습니다. 내년 국고채 순증 발행은 17.5조원 줄고, 2025년 귀속 근로·자녀장려금 기한 후 신청은 12/1로 마감(지급은 2027년 1월 15일)됐습니다.</p>
+    <p class="foot">12/2(수) 밤 국회 본회의에서 <b>2027년 예산안(825조원)</b>이 가결됐습니다. 내년 국고채 순증 발행은 17.5조원 줄고, 2025년 귀속 근로·자녀장려금 기한 후 신청은 12/1로 마감(지급은 2027년 1월 15일)됐습니다. 한국은행 금통위는 11/26 회의로 올해 일정이 끝나 다음 결정은 내년입니다.</p>
 
     <div class="todo-wrap">
       <div class="todo-head">
@@ -977,7 +980,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
   </section>
 
   <p class="foot-note">
-    포바가 김소라 님을 위해 만든 비서실입니다 · 2026.12.03<br>
+    포바가 김소라 님을 위해 만든 비서실입니다 · 2026.12.04<br>
     아이폰 홈 화면에 두려면 <b>Safari → 공유 → 홈 화면에 추가</b>
   </p>
 </main>
@@ -1044,7 +1047,7 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
   }
   function ddayText(dueStr) {
     var d = dayDiff(dueStr);
-    if (d === 0) return "오늘 마감";
+    if (d === 0) return "오늘";
     if (d > 0) return "D-" + d;
     return "D+" + (-d);
   }
@@ -1206,40 +1209,42 @@ textarea:focus{outline:none; border-color:var(--green-line); box-shadow:0 0 0 3p
   /* ---------------- 템플릿 ---------------- */
   var TEMPLATES = {
     thread: [
-      "코스피, 닷새 연속 올라 5,348.86 마감 📈",
+      "코스피, 엿새 연속 올라 5,518.27 — 한 달 만에 5,500 회복 📈",
       "",
-      "• 하루 +1.22%, 5거래일 누적 +13.9%",
-      "• 외국인 9,540억 순매수 — 4거래일 연속",
-      "• 코스닥은 732.20, 강보합",
+      "• 하루 +3.17%, 6거래일 누적 +17.5%",
+      "• 외국인 7,470억 순매수 — 5거래일 연속, 기관도 7,320억 매수 전환",
+      "• 코스닥 756.13 (+3.27%), 10/29 이후 처음 750선",
       "",
-      "배경엔 AI 투자심리 회복과 증안펀드 기대, 전력망 인허가 개혁법 통과가 있었습니다.",
-      "다만 간밤 나스닥은 −0.45%, 12/4 고용보고서가 남아 있어요 👇",
+      "미 하원 에너지 인프라 인허가 간소화 법안(BAAJA) 통과로 전력기기가 먼저 뛰었습니다.",
+      "다만 오늘 밤 22:30 미국 고용보고서가 남아 있어요 👇",
       "",
       "→ (링크)",
       "",
       PHRASE
     ].join("\n"),
     blog: [
-      "제목: 코스피 5,348 — 닷새 만에 13.9% 오른 12월, 숫자 3개",
+      "제목: 코스피 5,518 — 엿새 만에 17.5% 오른 12월, 숫자 3개",
       "",
       "[도입]",
-      "12월 2일 코스피가 1.22% 오른 5,348.86에 마감했습니다. 11/26부터 5거래일 연속, 합쳐서 13.9%. 14거래일 만에 5,300선을 회복했습니다.",
+      "12월 3일 코스피가 3.17% 오른 5,518.27에 마감했습니다. 6거래일 연속 상승, 누적으로 17.5%. 한 달 만에 5,500선을 회복했습니다.",
       "",
       "[1] 무엇이 올렸나",
-      "AI 투자심리 회복 + 증안펀드 가동 기대 + 전력망 인허가 개혁법의 미 하원 통과(전력·전선 테마). 외국인은 4거래일 연속 순매수.",
+      "미 하원의 경제적 부담 완화·일자리법(BAAJA) 통과로 전력기기·전선이 급등(HD현대일렉트릭 +20.08%)했고, 삼성전자 20만1,000원·SK하이닉스 133만7,000원으로 반도체도 다시 올랐습니다. 외국인 5거래일 연속, 기관도 3거래일 만에 매수 전환.",
       "",
       "[2] 숫자로 보기",
-      "코스피 5,348.86(+1.22%) / 코스닥 732.20(+0.07%) / 외국인 +9,540억 / 원·달러 1,326.20원 / 국고 3년 3.739% / 11월 물가 +2.7%",
+      "코스피 5,518.27(+3.17%) / 코스닥 756.13(+3.27%) / 외국인 +7,470억 / 원·달러 1,321.3원(2년 2개월 최저) / 국고 3년 3.766% / 미 10년물 5.08%",
       "",
       "[3] 남은 변수",
-      "12/4 22:30 미국 고용보고서 → 12/10 04:00 FOMC(25bp 91.5%) · 미 CPI · 동시만기. 미 10년물 5.07%와 엔비디아 중국 우회 반출 의혹이 부담.",
+      "12/4 22:30 미국 고용보고서 → 12/10 04:00 FOMC(25bp 91.9%) · 미 CPI · 동시만기. 미 10년물 5%대와 엔비디아 청문회, 개인 2조4천억 순매도가 부담.",
       "",
       PHRASE
     ].join("\n"),
     ideas: [
-      "# 경제: 코스피 5거래일 13.9% 상승을 30대 직장인 시각으로",
-      "# 경제: 11월 물가 2.7%로 둔화인데 국고 3년은 왜 올랐나",
-      "# 경제: 원/엔 824원, 19년 만의 최저 — 일본 여행·직구 타이밍인가",
+      "# 경제: 코스피 6거래일 17.5% 상승을 30대 직장인 시각으로",
+      "# 경제: 전력기기 하루 20% — BAAJA 법안이 뭐길래",
+      "# 경제: 원/엔 820원, 19년 만의 최저 — 일본 여행·직구 타이밍인가",
+      "# 경제: 원/달러도 1,321원, 강달러인데 원화가 더 센 이유",
+      "# 경제: 미 고용보고서 22:30, 결과에 따라 금리·환율 어디로",
       "# 일상: 연말정산 미리보기 12/18 전에 10분 만에 끝내는 순서",
       "# 일상: 12월 31일 전에 챙길 건강검진·스케일링",
       ""
